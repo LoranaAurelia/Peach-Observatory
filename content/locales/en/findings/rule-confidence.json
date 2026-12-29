@@ -1,0 +1,96 @@
+{
+  "device": {
+    "conditions": [
+      "Browser, input and display readings came from the same valid sample"
+    ],
+    "counterEvidence": [
+      "Emulation, a remote session or edited declarations could look similar"
+    ]
+  },
+  "desktopMobile": {
+    "conditions": [
+      "Desktop declarations, a mobile GPU family and touch support appeared together"
+    ],
+    "counterEvidence": [
+      "Specialised devices, compatibility modes or edited declarations can also fit"
+    ]
+  },
+  "locale": {
+    "conditions": [
+      "Chinese came first and the clock used UTC+8 in the same sample"
+    ],
+    "counterEvidence": [
+      "Both settings can be edited or left unchanged while travelling"
+    ]
+  },
+  "geoRoute": {
+    "conditions": [
+      "Exit location data and the device time zone were sampled close together"
+    ],
+    "counterEvidence": [
+      "An ISP exit across a time zone, daylight saving, device settings or database errors may explain a difference"
+    ]
+  },
+  "rtcRoute": {
+    "conditions": [
+      "The public STUN candidate and HTTP source used the same IP family at about the same time"
+    ],
+    "counterEvidence": [
+      "The final route may differ. Multiple exits or forwarding settings may also explain this"
+    ]
+  },
+  "echoRoute": {
+    "conditions": [
+      "Several successful exit readings used the same IP family at about the same time"
+    ],
+    "counterEvidence": [
+      "Multiple exits, network interfaces or server forwarding settings can affect this"
+    ]
+  },
+  "provider": {
+    "conditions": [
+      "IPQuery checked the same HTTP exit IP at about the same time"
+    ],
+    "counterEvidence": [
+      "A database may lag, misclassify or group everyone sharing an exit together"
+    ]
+  },
+  "worker": {
+    "conditions": [
+      "The page and Worker reported equivalent fields in one sample"
+    ],
+    "counterEvidence": [
+      "Browser compatibility or different policies in each context may explain a mismatch"
+    ]
+  },
+  "geoConflict": {
+    "conditions": [
+      "Both sources describe the same HTTP exit"
+    ],
+    "counterEvidence": [
+      "Different update schedules and address reassignments may affect location labels"
+    ]
+  },
+  "observed": {
+    "conditions": [
+      "This covers only what the APIs returned or we compared this time"
+    ],
+    "counterEvidence": [
+      "One sample can’t speak for other sessions, destinations or future results"
+    ]
+  },
+  "noConflict": {
+    "conditions": [
+      "Only comparable evidence from this run is covered"
+    ],
+    "counterEvidence": [
+      "Privacy risks can remain even if no rules fired"
+    ]
+  },
+  "unknown": {
+    "conditions": [],
+    "counterEvidence": [
+      "Missing, expired or omitted evidence stays unknown"
+    ]
+  }
+}

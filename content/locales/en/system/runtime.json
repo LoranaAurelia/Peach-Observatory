@@ -1,0 +1,5 @@
+{
+  "loading": "Checking services. You can start in standard mode now.",
+  "failed": "Remote status unknown. Standard mode is still available.",
+  "retry": "Check services again"
+}

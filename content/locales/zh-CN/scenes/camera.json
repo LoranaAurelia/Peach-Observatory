@@ -1,0 +1,10 @@
+{
+  "title": "镜头朝哪儿？",
+  "kicker": "EXPLICIT PERMISSION",
+  "lead": "咱看看，这次接进来的是哪一路视频。",
+  "lines": [
+    "{permissionLine}",
+    "设备设置不等于硬件的完整型号。咱没有录制或上传画面，取得的媒体轨道已经停止。"
+  ],
+  "reply": "回到实验列表"
+}

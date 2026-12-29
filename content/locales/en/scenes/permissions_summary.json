@@ -1,0 +1,10 @@
+{
+  "title": "What did permission add?",
+  "kicker": "PERMISSION REVIEW",
+  "lead": "I’ve gathered the results of the experiments we tried.",
+  "lines": [
+    "{permissionsSummary}",
+    "Saves and AI summaries omit coordinates, place names and original device names. AI may receive location accuracy, distance and some audio or video settings. Only a place lookup sends coordinates to BigDataCloud."
+  ],
+  "reply": "Let’s check your guesses."
+}

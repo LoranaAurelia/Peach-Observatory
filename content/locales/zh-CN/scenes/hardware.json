@@ -1,0 +1,19 @@
+{
+  "title": "谁在画这页终端",
+  "kicker": "RENDERING & CAPABILITIES",
+  "lead": "画出这些字的时候，浏览器用了什么呀？",
+  "lines": [
+    "{hardwareInsight}",
+    "{gpuLine}"
+  ],
+  "reply": "等等，咱们回头看看权限。",
+  "missing": {
+    "lead": "这回连渲染器的名字也没拿到。",
+    "lines": [
+      "咱没法从这几项认出硬件。详情里记着每一项的读取结果。"
+    ]
+  },
+  "leadVariants": [
+    "咱去翻翻画这页用的工具。"
+  ]
+}

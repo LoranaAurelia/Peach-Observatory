@@ -1,0 +1,24 @@
+[Unit]
+Description=Peach Observatory browser privacy experience
+After=network.target
+[Service]
+Type=simple
+User=peach-observatory
+Group=peach-observatory
+WorkingDirectory=/opt/peach-observatory
+Environment=NODE_ENV=production
+Environment=HOST=127.0.0.1
+EnvironmentFile=/etc/peach-observatory.env
+RuntimeDirectory=peach-observatory
+RuntimeDirectoryMode=0700
+Environment=AIRISU_DATABASE=/run/peach-observatory/session.sqlite
+ExecStart=/usr/bin/node --import tsx apps/server/src/main.ts
+Restart=on-failure
+NoNewPrivileges=true
+PrivateTmp=true
+ProtectSystem=strict
+ProtectHome=true
+ReadWritePaths=/run/peach-observatory
+UMask=0077
+[Install]
+WantedBy=multi-user.target

@@ -1,0 +1,94 @@
+{
+  "button": "You guessed wrong",
+  "choose": "Oh! Which bit did I miss?",
+  "acknowledge": "Aw, I was feeling pretty good about that one. Let me cross it out.",
+  "other": "One more thing",
+  "undo": "Undo correction",
+  "dismiss": "Okay, go on.",
+  "summary": "I’ve crossed these guesses out — {topics}. The readings are still there if you want another look.",
+  "summaryOne": "I’ve crossed out my guess about {topics}. The original readings are still there.",
+  "local": "This only changes the guesses on this page. No new checks or AI requests.",
+  "topics": {
+    "device": {
+      "label": "Device and browser",
+      "lines": [
+        "I took the browser at its word. A phone asking for a desktop site can look an awful lot like a computer. Emulation and remote desktops can trip me up too.",
+        "And then there are touch laptops, foldables… Right. Even a very detailed model name is still just what the browser told me."
+      ]
+    },
+    "display": {
+      "label": "Window and interface",
+      "lines": [
+        "I measured the window once and assumed you always used it that way. Split the screen or change the zoom and I’d get a different answer.",
+        "Even dark mode might just be the system noticing it’s evening."
+      ]
+    },
+    "locale": {
+      "label": "Language and clock",
+      "lines": [
+        "I gave you credit for the browser’s habits. Maybe you left the clock alone after a trip or inherited someone else’s settings.",
+        "Give me just a language and a time zone and I still couldn’t find you on a map."
+      ]
+    },
+    "graphics": {
+      "label": "Graphics and hardware",
+      "lines": [
+        "I asked what drew this page. A remote desktop, a virtual machine or disabled acceleration can give me a name miles away from the card you installed.",
+        "Memory can be rounded or capped and processor counts can be limited. I won’t use these lines as your parts list."
+      ]
+    },
+    "network": {
+      "label": "Network exit and proxy",
+      "lines": [
+        "I put the different exits down to a proxy or split routing. Multiple interfaces or ISP exits can do that too. WebRTC may never use the candidate it reported.",
+        "Language, clocks and database labels are even trickier. Travel, old IP records and shared exits can all throw me off. The carrier name describes the exit, leaving your SIM and internet plan a mystery."
+      ]
+    },
+    "location": {
+      "label": "Location and distance",
+      "lines": [
+        "The browser’s dot can drift. Mock locations, extensions and remote sessions can move it too. Even the error radius is an estimate.",
+        "Place names follow the coordinates. Move the dot and the city or district might change too. IP databases make mistakes as well. Your home address stays well out of this."
+      ]
+    },
+    "camera": {
+      "label": "Camera input",
+      "lines": [
+        "I went by the label and lens direction. An external or virtual camera or a driver could tell a different story from the lens in front of you.",
+        "Resolution and frame rate belong to this stream. The camera might go higher. I didn’t look at you or the room."
+      ]
+    },
+    "microphone": {
+      "label": "Microphone input",
+      "lines": [
+        "Right, USB could mean an audio interface. Bluetooth could be something other than a headset. A virtual input could even carry another app’s sound.",
+        "I read the name and settings without listening to you. Even the channel count won’t tell me how many microphones you own."
+      ]
+    },
+    "privacy": {
+      "label": "Privacy and API differences",
+      "lines": [
+        "I may have given a privacy tool too much credit. Browser quirks, compatibility settings and even a change in rendering state can make two results differ.",
+        "Two matches won’t tell us if a site can recognise you next time. GPC and DNT ask for privacy. Whether a site listens is another question."
+      ]
+    }
+  },
+  "networkReplies": {
+    "route": [
+      "I saw two public addresses and guessed proxy or split routing. Several interfaces or ISP exits could do the same thing.",
+      "The requests did take different exits. I got the reason wrong. You can still go back and compare the addresses."
+    ],
+    "locale": [
+      "Two clocks out of step and my mind went straight to a proxy. Maybe you kept your time zone after a trip or your ISP exits in the next zone.",
+      "IP records can go stale too. Those two clues won’t tell me where you are."
+    ],
+    "provider": [
+      "I followed IPQuery’s label. It could be wrong, out of date or shared by everyone on the same exit.",
+      "The carrier name belongs to the exit network. Your SIM or broadband plan could be different. The original label is still there."
+    ],
+    "rtc": [
+      "I saw different public addresses and jumped to a proxy or split routing. Multiple interfaces or ISP exits could explain them too.",
+      "And WebRTC only gave me candidates. I might have mistaken a possible path for the one the connection actually took."
+    ]
+  }
+}

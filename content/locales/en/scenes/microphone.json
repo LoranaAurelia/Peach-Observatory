@@ -1,0 +1,10 @@
+{
+  "title": "What’s on for the mic?",
+  "kicker": "EXPLICIT PERMISSION",
+  "lead": "Let’s peek at the audio settings.",
+  "lines": [
+    "{permissionLine}",
+    "Sample rate and channels describe this track. I stopped it without recording or recognising any speech."
+  ],
+  "reply": "Back to experiments"
+}

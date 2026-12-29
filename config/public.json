@@ -1,0 +1,21 @@
+{
+  "locale": "zh-CN",
+  "version": "0.18.1",
+  "checkpointMaxAgeSeconds": 86400,
+  "commandMs": 12,
+  "phraseMs": 9,
+  "transitionMs": 110,
+  "bootMs": 1350,
+  "decorativeMs": 1800,
+  "gateDelayMs": 500,
+  "networkTimeoutMs": 6000,
+  "requestTimeoutMs": 15000,
+  "aiTimeoutMs": 45000,
+  "verificationTimeoutMs": 20000,
+  "checkpointDebounceMs": 500,
+  "spinnerMs": 130,
+  "rawMaxChars": 24000,
+  "readingMaxParagraphs": 3,
+  "readingMaxChars": 240,
+  "readingMaxFindings": 2
+}

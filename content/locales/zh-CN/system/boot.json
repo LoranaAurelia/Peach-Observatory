@@ -1,0 +1,30 @@
+{
+  "observer": "Lorana Aurelia",
+  "session": "guest / anonymous",
+  "shell": "peachsh",
+  "protocol": "AIP / 1.0",
+  "theme": "Iris Nocturne",
+  "version": "0.18.1",
+  "ready": "就绪",
+  "remote": "网络观察未开启",
+  "welcome": "啊，接通啦！这里是桃枝观测室，咱是雪桃。",
+  "exposureLead": "你才刚打开网页，浏览器就告诉了咱什么？",
+  "exposureBody": "先别说你用的是什么喔。咱来猜，猜错了就戳穿咱。",
+  "permissionBoundary": "要查网络、请 AI 解读或试用设备，都会另外问你。",
+  "footnote": "命令对应网页中的检测动作，不会执行你电脑上的 Shell。",
+  "motd": [
+    "请把桃核留在终端外。上次卡在回车键底下的那颗，咱找了好久。",
+    "刚才要是看见一串 jjjjjj……是咱的桃枝压着键盘了。",
+    "今天枝头多了三朵花。诶，终端这头也多了一个人。",
+    "跨位面通信正常。试着往对面递了片花瓣，没递过去。",
+    "值班笔记写到一半，笔开花了。咱还是用键盘吧。"
+  ],
+  "observerLabel": "Observer",
+  "sessionLabel": "Session",
+  "shellLabel": "Shell",
+  "themeLabel": "Theme",
+  "motdLabel": "MOTD",
+  "themeVersion": "IRIS NOCTURNE · {version}",
+  "terminalPath": "~/observatory",
+  "welcomePath": "~/welcome"
+}

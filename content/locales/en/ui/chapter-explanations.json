@@ -1,0 +1,52 @@
+{
+  "title": "How I worked it out",
+  "close": "Hide explanation",
+  "detail": "Check raw readings",
+  "more": "{count} more",
+  "covered": "We’ve covered these. Details still has the numbers.",
+  "empty": "No readings left here to base a guess on.",
+  "unavailable": "I know where the request stopped, but I got no settings. Details has the reason.",
+  "restored": "The save left out the raw values. The earlier explanation is still here.",
+  "reports": {
+    "permissions_summary": [
+      "Take the camera. You could say yes while another app’s using it and get no settings back. I count the experiments with usable results.",
+      "Tried one experiment three times? I count it once and take the last result on record."
+    ],
+    "summary": [
+      "Even if I point to the same line three times, it’s one clue. For repeat checks I use the last result on record.",
+      "To guess a phone from window size and touch, I need both readings together. If one’s missing or they’re too far apart in time, I keep them separate."
+    ]
+  },
+  "how": {
+    "ua": "Your browser sends a string of names. You might spot several browsers in one line. It helps older sites recognise them.",
+    "platform": "Older pages use this to recognise the OS. Try an Android phone and you might see Linux here too.",
+    "uaHints": "I can ask a follow-up. Sometimes the browser adds an OS version, processor architecture or even a model name.",
+    "worker": "I ask the page and a little program running in the background for platform and language, then compare their answers from the same run.",
+    "capabilities": "I’m checking what the browser makes available. Using each feature may still depend on permission and the environment.",
+    "screen": "A page gets dimensions for layout. With system scaling, those numbers can look quite different from the pixels on the panel.",
+    "viewport": "Narrow the window and fewer words fit on a line. I wrote down the size earlier, so the numbers here stay put.",
+    "input": "Three questions. How many fingers at once? How precise is the pointer? Can the page tell when you’re hovering over a button before you click?",
+    "preferences": "Ever switched to dark mode and watched a page follow along? A site can ask the browser about colours and motion.",
+    "languages": "The browser lists languages in preference order. A page can read that list to pick one to try first.",
+    "timezone": "I asked the browser to show an instant in local time and tell me its time zone. Forget to change it on a trip and that clock still follows home.",
+    "formats": "I gave it a date to see whether the month or day came first, then a big number to see where the separators went. Just examples.",
+    "cpu": "If I had a pile of pictures to process, how many could I start at once? The browser gives me a logical processor count, sometimes reduced. The CPU model stays a mystery.",
+    "memory": "Ask about RAM and the browser picks a nearby bracket, sometimes with a cap. Two machines with wildly different amounts can give the same answer.",
+    "webgl": "The graphics API reports a renderer and some capabilities. I might get a GPU family, a translation layer or a software renderer.",
+    "webgpu": "I asked what the graphics adapter would share and which features it supported. No stress test.",
+    "media": "I asked about several audio and video formats. The browser gives a confidence hint. We’d still need to try playback.",
+    "canvas": "Give two devices the same picture to draw, right down to the letters. A few pixels around the edges can still differ. Here I drew it twice and compared the digests.",
+    "audio": "I made a tiny sound in memory and took its digest. No microphone, nothing to hear.",
+    "fonts": "I tried six preset font names and measured the same text. Font substitution or similar letter widths could give identical results.",
+    "storage": "The browser estimates how much storage this site gets. Don’t go shopping for a hard drive on the strength of that number!",
+    "privacy": "I can see which signals, like DNT and GPC, your browser passes along. Whether sites act on them is up to them. The cookie line only covers the general setting.",
+    "permissions": "Checking permission states won’t bring up a prompt. We’ll only find out whether a device actually opens if you try that experiment.",
+    "connection": "The browser estimates a speed bracket from recent connections. This page didn’t run a speed test.",
+    "network": "When you connected, the server saw a source address. I had to look that address up to get a network and a region.",
+    "webrtc": "The browser asks STUN for possible connection addresses. The camera and mic stay off. A candidate might never be used.",
+    "networkRoutes": "The browser asks several services the same question. “Which address did my request come from?” That’s how I compare the exits.",
+    "geolocation": "The browser gives coordinates and an estimated margin of error. It doesn’t name the source. GPS, Wi-Fi or network data could all play a part.",
+    "camera": "The video track may even list the lens direction. Its resolution and frame rate describe this stream. The camera could go higher.",
+    "microphone": "I read the settings for this audio track. Channels, sample rate, echo cancellation and noise suppression can all show up. Sometimes there’s even a device name. I can read that without hearing a sound."
+  }
+}

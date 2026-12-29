@@ -1,0 +1,17 @@
+{
+  "fictional": true,
+  "contentVersion": "0.17.0",
+  "scope": "Exhaustive Cartesian product of this finite catalog, not every possible browser value, model output or live UX state. Standard-mode composition only; no network or AI requests.",
+  "cases": 13440,
+  "supplementalCases": 17,
+  "totalCases": 13457,
+  "scenesPerCase": 11,
+  "totalChapters": 148027,
+  "totalParagraphs": 414760,
+  "uniqueParagraphs": 468,
+  "uniqueAdjacentPairs": 1028,
+  "uniqueSummaries": 4498,
+  "longParagraphCandidates": 0,
+  "anomalyCount": 0,
+  "anomalies": []
+}

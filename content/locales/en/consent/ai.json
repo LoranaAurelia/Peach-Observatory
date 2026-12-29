@@ -1,0 +1,18 @@
+{
+  "title": "Let AI write this report?",
+  "description": "AI only writes the report. This site sends the summaries below to the model provider for Snow Peach’s commentary.",
+  "retention": "This site holds AI jobs and results for up to {duration}. Continuing won’t extend that time. Expired records become inaccessible and are cleared while the service runs or when it restarts. Verification, quota and site spending records have separate retention periods. The model provider may keep data under its own policy.",
+  "verification": "Your browser solves an ALTCHA challenge locally. No puzzles to look at or third-party verification service.",
+  "quota": "One full run per {window} for each anonymous token or public IP. People sharing an IP may share this allowance.",
+  "noNetwork": "You’ll still be asked separately about network checks, location, camera and microphone.",
+  "provider": "Model provider",
+  "policy": "Provider’s data policy",
+  "fallback": "If AI is unavailable, I’ll use the standard text. Late replies won’t replace anything you’ve read.",
+  "scopeLabel": "What goes to the model",
+  "scope": "Local checks send system and browser families, viewport size, languages, time zone, display preferences, hardware and graphics categories, API support, test summaries and rule-based guesses. The recommendation demo uses matching category tags.",
+  "excluded": "The model won’t receive full IPs, candidate addresses, coordinates, place names, device names or IDs, fingerprint hashes, font names, raw user agents, GPU models or request headers. This site and its delivery service still see connection details such as the source IP.",
+  "retentionLabel": "Retention",
+  "verificationLabel": "Verification and usage",
+  "optionalScope": "If you opt in to the relevant checks, the summary can also include exit region, public ASN, carrier and organisation labels, network type, route comparisons, permission results, location accuracy, estimated location source and distance, and broad device types and selected camera or microphone settings.",
+  "excludedLabel": "What stays out"
+}

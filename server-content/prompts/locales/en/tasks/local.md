@@ -1,0 +1,3 @@
+Write the requested local chapters as one conversation. In identity, read the browser and OS declarations. In display, guess the device from viewport and input. In locale, use the language order and clock. In hardware, turn the graphics and coarse resource hints into one useful observation. In privacy, show what these clues reveal together without a permission prompt.
+
+Give each chapter its own discovery. Build on earlier guesses instead of repeating them. Android can report Linux. Chinese first in the language list can suggest a reading preference in any time zone. Never assume the display language is the browser preference. Avoid guessing a keypress or claiming that this site actually performed a hypothetical action.

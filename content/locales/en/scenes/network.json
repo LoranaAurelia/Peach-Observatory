@@ -1,0 +1,17 @@
+{
+  "title": "The exit a site sees",
+  "kicker": "SERVER OBSERVATION",
+  "lead": "Let me hop over to the receiving end.",
+  "lines": [
+    "{networkInsight}",
+    "{networkLocationLine}",
+    "{networkBoundaryLine}"
+  ],
+  "reply": "What other experiments are there?",
+  "missing": {
+    "lead": "No usable network result this time.",
+    "lines": [
+      "I listed each request in Details. You can see where it got stuck."
+    ]
+  }
+}

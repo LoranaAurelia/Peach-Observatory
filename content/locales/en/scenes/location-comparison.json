@@ -1,0 +1,37 @@
+{
+  "noNetwork": "I have a location, but no network location to compare it with yet.",
+  "noCoordinates": "The network record has no usable IP coordinates. I can’t measure that distance.",
+  "stale": "The two readings are too far apart in time or missing a timestamp. I’ll hold off on comparing them.",
+  "conflictingSources": "One exit, several different places in the databases. I’ll leave the distance blank.",
+  "distance": "Your location reading and this site’s exit point are about {distance} km apart, using {source}.",
+  "boundedDistance": "Even after allowing for both reported error radii, the estimated gap is still about {distance} km or more.",
+  "farConditional": "That far? Going by this reading and the IP database, your device and exit are probably in different areas.",
+  "farPossible": "That’s quite a gap. Your device and exit may be in different areas.",
+  "farPossibleCoarse": "Both sides gave an error radius. The device’s circle is quite wide, though the two may still be in different areas.",
+  "farPossibleSmallGap": "Even allowing for both error radii, the circles don’t overlap. The device and exit might be apart.",
+  "near": "There’s little sign of cross-region forwarding in that distance.",
+  "overlapping": "The two circles overlap. I can’t separate the device and exit this time.",
+  "missingGpsAccuracy": "The location reading gave no usable error radius. I don’t know how wide to draw that circle.",
+  "missingIpAccuracy": "The IP database gave no usable error radius, so I can’t work out the minimum distance between the two areas.",
+  "proxyBoundary": "To work out why they’re so far apart I’d look at the exits and routes next.",
+  "proxySupported": "Remember those earlier routes? They used different public exits too. Put those together and I’m leaning more towards a proxy or split routing.",
+  "sources": {
+    "local": "Local IP database",
+    "ipquery": "IPQuery"
+  },
+  "conditions": {
+    "reported": "We’re comparing reported coordinates. The actual locations haven’t been verified.",
+    "fresh": "Location and network readings were taken close together.",
+    "noSpoof": "The browser position hasn’t been simulated, overridden or relayed from another device.",
+    "database": "The IP database hasn’t misplaced the exit by a large distance.",
+    "estimatedRadii": "Each radius is the provider’s estimate. Real errors may extend beyond it.",
+    "unknownGps": "No usable location radius to estimate the device’s area.",
+    "unknownIp": "No IP database radius to calculate the minimum distance after both margins."
+  },
+  "counterEvidence": {
+    "differentSources": "IP databases disagree about coordinates, country or time zone.",
+    "overlap": "At least one error radius covers the distance between both points.",
+    "near": "The gap is too small to put the points in clearly separate regions.",
+    "stale": "The timing doesn’t support a simultaneous comparison."
+  }
+}

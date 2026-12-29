@@ -1,0 +1,19 @@
+{
+  "title": "Finger or mouse?",
+  "kicker": "DISPLAY & INPUT",
+  "lead": "My turn to guess! How did you get in here?",
+  "lines": [
+    "{displayInsight}",
+    "{viewportLine} {preferencesLine}"
+  ],
+  "reply": "Guess which language I usually read.",
+  "missing": {
+    "lead": "I couldn’t get the window size or touch support.",
+    "lines": [
+      "You caught me. I didn’t see what you clicked with. You win this one."
+    ]
+  },
+  "leadVariants": [
+    "One look at that window and I’m ready for another guess."
+  ]
+}

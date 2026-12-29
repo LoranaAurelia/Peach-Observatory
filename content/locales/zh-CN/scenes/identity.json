@@ -1,0 +1,19 @@
+{
+  "title": "浏览器怎么介绍你",
+  "kicker": "SELF-REPORTED IDENTITY",
+  "lead": "咱先看看它报了什么名字。",
+  "lines": [
+    "{identityLine}",
+    "{platformLine}"
+  ],
+  "reply": "那你猜猜，我是用手机还是电脑进来的。",
+  "missing": {
+    "lead": "咦，系统和浏览器的名字都没问出来。",
+    "lines": [
+      "咕……第一题就把咱难住了。名字没问着，咱还有别的办法。"
+    ]
+  },
+  "leadVariants": [
+    "还没问你呢，浏览器倒先做起自我介绍了。"
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "identity": "airisu probe identity --browser",
+  "display": "airisu inspect viewport --input",
+  "locale": "airisu read locale --format",
+  "hardware": "airisu inspect hardware --capabilities",
+  "privacy": "airisu correlate evidence --local",
+  "network": "airisu trace uplink --server-view",
+  "geolocation": "airisu request geolocation --once",
+  "camera": "airisu request camera --metadata-only",
+  "microphone": "airisu request microphone --metadata-only",
+  "summary": "airisu compose report --evidence-only",
+  "cleanup": "airisu purge session --keep-view",
+  "permissions_summary": "airisu permissions --summary"
+}

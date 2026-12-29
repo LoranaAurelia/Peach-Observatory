@@ -1,0 +1,82 @@
+{
+  "interpret": [
+    "What did you find?",
+    "Go on, take a guess.",
+    "Let’s hear it.",
+    "See anything interesting?",
+    "Your turn, Snow Peach."
+  ],
+  "explain": {
+    "identity": [
+      "Can we trust what it says?",
+      "Where did you spot the OS?"
+    ],
+    "display": [
+      "How can a page tell I can tap it?",
+      "Screen or window? What’s the difference?"
+    ],
+    "locale": [
+      "Where did you find the language and clock?",
+      "I didn’t pick a language. How did it know?"
+    ],
+    "hardware": [
+      "Can a page ask for my GPU model?",
+      "Where do those specs come from?"
+    ],
+    "privacy": [
+      "How did the page find that out?",
+      "How did you measure those?"
+    ],
+    "network": [
+      "Which address did the site see?",
+      "Could another site see a different exit?"
+    ],
+    "geolocation": [
+      "How did the browser get that location?",
+      "What does that location reading mean?"
+    ],
+    "camera": [
+      "Where does it say which way the lens faces?",
+      "How did you get the size and frame rate?"
+    ],
+    "microphone": [
+      "How can a page see noise suppression?",
+      "How did you read the mic settings?"
+    ],
+    "permissions_summary": [
+      "I said yes. Why might there be no result?",
+      "If I tried twice, does that count twice?"
+    ],
+    "summary": [
+      "How did you make those guesses?",
+      "What if two clues disagree?"
+    ],
+    "default": [
+      "Walk me through that?"
+    ]
+  },
+  "more": [
+    "Oh, there’s more?",
+    "Mm-hmm, go on.",
+    "And then?",
+    "Let’s look a little further.",
+    "Anything else?"
+  ],
+  "report": [
+    "Let’s check your guesses.",
+    "Show me what you wrote.",
+    "Time for the big reveal!",
+    "Okay, let’s see it."
+  ],
+  "reportMore": [
+    "What’s on the next page?",
+    "Go on, I’m listening.",
+    "Turn the page.",
+    "What else?"
+  ],
+  "permissionRead": [
+    "Back to experiments.",
+    "Let’s try something else.",
+    "All done here. Take me back."
+  ]
+}

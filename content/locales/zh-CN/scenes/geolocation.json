@@ -1,0 +1,9 @@
+{
+  "title": "这个点能精确到哪儿？",
+  "kicker": "EXPLICIT PERMISSION",
+  "lead": "位置这项有结果了，咱直接给你看。",
+  "lines": [
+    "{permissionLine}"
+  ],
+  "reply": "回到实验列表"
+}

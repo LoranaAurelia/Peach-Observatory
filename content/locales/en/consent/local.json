@@ -1,0 +1,5 @@
+{
+  "description": "Language, screen, hardware and rendering checks run here. The report stays on this device.",
+  "boundary": "The server sees your source IP as soon as you load the page.",
+  "storage": "You can save progress on this device for up to 24 hours. Saves omit precise coordinates, full IPs, media IDs and fingerprint hashes."
+}

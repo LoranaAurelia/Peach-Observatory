@@ -1,0 +1,209 @@
+{
+  "desktopMobile": {
+    "title": "Desktop site mode?",
+    "body": "Did you tick “Desktop site”? Your browser introduced itself as a computer, then handed me a mobile GPU and a touchscreen.",
+    "alternatives": [
+      "Desktop site mode",
+      "Edited platform string or an unusual device"
+    ]
+  },
+  "workerMismatch": {
+    "title": "The page and Worker disagree",
+    "body": "Hang on. I asked the page and its background Worker together and got different platform or language details. A privacy or compatibility tweak might reach just one of them. The browser itself could do that too.",
+    "alternatives": [
+      "Different policies for each context",
+      "Browser behaviour or a modified environment"
+    ]
+  },
+  "canvasVaries": {
+    "title": "Two drawings, different results",
+    "body": "I drew the very same thing twice and the digests changed! A privacy feature might be adding a little randomness, or the rendering state could have changed.",
+    "alternatives": [
+      "Privacy randomisation",
+      "A change in rendering state or implementation"
+    ]
+  },
+  "canvasStable": {
+    "title": "Two drawings, matching digests",
+    "body": "The two drawings came out alike. A site could compare that digest with another one. We haven’t tried it across visits.",
+    "alternatives": []
+  },
+  "privacySignal": {
+    "title": "Your browser spoke up",
+    "body": "It sent GPC or DNT. The site can read your preference. What it does next is up to the site.",
+    "alternatives": []
+  },
+  "memoryRounded": {
+    "title": "Memory, give or take",
+    "body": "Browsers round memory into brackets and sometimes cap it. If a page says you need more RAM, maybe hold off on that purchase.",
+    "alternatives": []
+  },
+  "networkClass": {
+    "title": "A hint about connection speed",
+    "body": "Sites can use the browser’s recent performance estimates to choose which pictures and videos to load.",
+    "alternatives": []
+  },
+  "limited": {
+    "title": "A few gaps",
+    "body": "Some checks were limited, unfinished or left out of the save. I’ll leave those blank. Your hardware could be right there.",
+    "alternatives": []
+  },
+  "noConflict": {
+    "title": "These clues agree",
+    "body": "The readings I could compare line up. That leaves the wider question of anonymity open.",
+    "alternatives": []
+  },
+  "insufficientEvidence": {
+    "title": "Too little to compare",
+    "body": "I’m short a few readings. I’ll need both sides before I can call a mismatch.",
+    "alternatives": []
+  },
+  "networkTimezone": {
+    "title": "The clocks disagree",
+    "body": "The exit database and browser gave different UTC offsets at sampling time. An ISP exit across a time zone, daylight saving, a proxy, clock settings or a database error could explain it.",
+    "alternatives": [
+      "ISP exit across a time zone or different daylight saving rules",
+      "Proxy, travel, manual settings or database error"
+    ]
+  },
+  "likelyPhone": {
+    "title": "I’m guessing a phone",
+    "body": "A narrow window and touch support… Wait, I could get both on a laptop. Ah, there it is! Your browser says mobile too.",
+    "alternatives": [
+      "Emulation or edited declarations",
+      "Foldable screen or split view"
+    ]
+  },
+  "likelyTablet": {
+    "title": "Looks like a tablet",
+    "body": "I’m betting on a tablet. Plenty of room, touch input, and the browser slipped me a tablet flag to go with them.",
+    "alternatives": [
+      "Device emulation",
+      "Edited platform declaration"
+    ]
+  },
+  "desktopInput": {
+    "title": "A computer, perhaps?",
+    "body": "Wide window, desktop browser, mouse or trackpad support. You’re on a computer, right? Whether you just pressed Enter… oh, I wish I knew.",
+    "alternatives": [
+      "Remote desktop",
+      "Device emulation"
+    ]
+  },
+  "chineseLocale": {
+    "title": "Do you often read Chinese?",
+    "body": "Before I could ask which language you like, your browser put Chinese first. And your clock’s on UTC+8 too.",
+    "alternatives": [
+      "Settings kept while travelling",
+      "Manual settings or a shared device"
+    ]
+  },
+  "networkLocale": {
+    "title": "A different time zone at the exit",
+    "body": "A proxy could fit. Your device favours Chinese and UTC+8, while the exit’s time zone differs.",
+    "alternatives": [
+      "Proxy or shared exit",
+      "Travel, remote environment or a database error"
+    ]
+  },
+  "publicRouteMismatch": {
+    "title": "The web page and WebRTC see different exits",
+    "body": "I’d check for a proxy or split routing. The HTTP source and a public WebRTC candidate differ even within the same IP family.",
+    "alternatives": [
+      "Proxy, split routing or multiple exits",
+      "Forwarding settings or a candidate that never gets used"
+    ]
+  },
+  "publicRouteFork": {
+    "title": "WebRTC found several possible exits",
+    "body": "Some public candidates match HTTP and others don’t, all within one IP family. I’d lean towards split routing or multiple exits.",
+    "alternatives": [
+      "Multiple interfaces or exits",
+      "Proxy or split routing. A candidate may never be used"
+    ]
+  },
+  "regionalRoutesDiffer": {
+    "title": "Different destinations, different exits",
+    "body": "Requests sent around the same time showed different public sources. Destination-based routing, a proxy or multiple exits could fit. The destination country tells us where the service is.",
+    "alternatives": [
+      "Destination-based routing, proxy or multiple exits",
+      "Multiple interfaces or server forwarding settings"
+    ]
+  },
+  "dualStackReachable": {
+    "title": "Both IPv4 and IPv6 worked",
+    "body": "Each dedicated endpoint returned the expected address family. Both paths worked here. Other destinations may differ.",
+    "alternatives": []
+  },
+  "providerProxySignal": {
+    "title": "IPQuery flagged a possible proxy",
+    "body": "IPQuery assigned at least one VPN, proxy or Tor flag. I’d consider forwarding, though shared or mislabelled addresses can fool a database. I can’t name an app from that.",
+    "alternatives": [
+      "Provider data may be stale or wrong",
+      "Visitors sharing an exit may inherit its label"
+    ]
+  },
+  "providerHostingSignal": {
+    "title": "IPQuery flagged a hosting network",
+    "body": "IPQuery lists the HTTP exit as a data centre or hosting network. That suggests a hosted address. Its owner, the visitor and any VPN or proxy use remain open questions.",
+    "alternatives": []
+  },
+  "providerMobileSignal": {
+    "title": "IPQuery flagged a mobile network",
+    "body": "The HTTP exit may belong to a mobile carrier. This label leaves Wi-Fi, cellular and the radio generation open.",
+    "alternatives": []
+  },
+  "networkGeoConflict": {
+    "title": "Two sources disagree",
+    "body": "Local MMDB and IPQuery disagree about the country or UTC offset of a single HTTP exit. That’s one address with two labels.",
+    "alternatives": [
+      "Different update schedules",
+      "Address reassignment or rough location data"
+    ]
+  },
+  "locationComparisonConditional": {
+    "title": "Device and exit likely far apart",
+    "body": "If the location is genuine and the IP database is reasonably accurate, your device and exit are probably in different areas. The distance alone won’t tell me why.",
+    "alternatives": [
+      "Simulated or remote position",
+      "IP database error, distant carrier exit or proxy"
+    ]
+  },
+  "locationComparisonPossible": {
+    "title": "Device and exit may be apart",
+    "body": "The distance suggests a gap. The accuracy and distance limits in the comparison leave room for doubt.",
+    "alternatives": [
+      "Uncertain error radius",
+      "Database or browser location error"
+    ]
+  },
+  "locationComparisonConflict": {
+    "title": "One exit, two places",
+    "body": "The databases put this exit in different places. I’ll set both estimates aside when judging whether your device and exit are apart.",
+    "alternatives": [
+      "Update timing or address reassignment",
+      "Coordinate or country error"
+    ]
+  },
+  "locationComparisonUnknown": {
+    "title": "The location question stays open",
+    "body": "The comparison shows what’s missing or in conflict. There isn’t enough to establish a gap, and a proxy is still possible.",
+    "alternatives": []
+  },
+  "regionalDomesticSplit": {
+    "title": "Different exits for mainland China and overseas",
+    "body": "Mainland and overseas endpoints saw different public sources in the same IP family around the same time. I’d suspect split routing, a proxy or multiple exits. The route changed. Your location stays a mystery.",
+    "alternatives": [
+      "Destination-based routing, proxy or multiple exits",
+      "Different interfaces or network paths"
+    ]
+  },
+  "locationComparisonOrigin": {
+    "title": "Location may have followed the exit",
+    "body": "The uncertainty is wide and the region or coordinates fit a measured exit. If the browser used an IP estimate, the distance to another exit tells us little about the device.",
+    "alternatives": [
+      "The system may combine IP, wireless or cached location data",
+      "Exit labels may be wrong. The browser didn’t name its source"
+    ]
+  }
+}

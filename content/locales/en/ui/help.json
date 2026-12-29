@@ -1,0 +1,41 @@
+{
+  "intro": "Welcome to {projectName} on {terminalName}. Snow Peach guesses your device from the clues your browser offers. Open Details beside a result for readings and sources. Looking back never runs a check again.",
+  "keyboard": [
+    {
+      "key": "Tab / Shift Tab",
+      "text": "Move focus. Enter activates a button"
+    },
+    {
+      "key": "↑ ↓ / PageUp PageDown",
+      "text": "Browse the terminal history"
+    },
+    {
+      "key": "← / → (choices)",
+      "text": "Move within the current choices without confirming"
+    },
+    {
+      "key": "Enter (terminal)",
+      "text": "Reveal this part or continue at a pause. Never grants permission."
+    },
+    {
+      "key": "Esc",
+      "text": "Close details or a dialog"
+    },
+    {
+      "key": "Space",
+      "text": "Use normal browser scrolling"
+    }
+  ],
+  "privacy": [
+    "Basic checks and rules run locally. Opening Details runs no checks or uploads.",
+    "Network checks, AI and each device experiment ask separately. For location you can choose coordinates alone or look up a place. A lookup sends live coordinates to BigDataCloud and reveals the lookup IP to it.",
+    "Local saves last up to {duration}. They can’t be restored after expiry. If the page is closed, expired data may stay until you return.",
+    "Finishing tries to delete the local save and shows the result. You can still read this page.",
+    "Exports omit full IPs, precise coordinates, fingerprint digests, device IDs, raw user agents and analyses that depend on sensitive values.",
+    "We don’t collect real names, browsing history, other sites’ cookies, Wi-Fi passwords or lists of installed software.",
+    "Visiting this site reveals connection details such as your source IP. The operator and providers manage proxy, CDN and origin logs. Ending a run can’t guarantee removal of those records."
+  ],
+  "modes": "Standard mode picks lines locally based on the readings. With AI, the model receives the summaries you approve and writes the commentary. Standard text takes over if AI is unavailable.",
+  "source": "The airisu commands show what this page checks. They never run shell commands on your machine.",
+  "reading": "When you see guest, it’s your turn. Scroll up to reread, then jump to the latest reply or continue to follow along. “Skip animation” keeps each pause. “Show whole chapter” reveals all remaining lines."
+}

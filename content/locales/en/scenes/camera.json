@@ -1,0 +1,10 @@
+{
+  "title": "Which way is the lens facing?",
+  "kicker": "EXPLICIT PERMISSION",
+  "lead": "Let’s see which video input the browser picked.",
+  "lines": [
+    "{permissionLine}",
+    "These are the settings for this stream. I’ve stopped the track without recording or uploading any video."
+  ],
+  "reply": "Back to experiments"
+}

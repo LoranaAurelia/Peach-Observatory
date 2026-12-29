@@ -1,0 +1,37 @@
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm.
+
+> peach-observatory@0.14.0 test:offline
+> node --experimental-transform-types --import ./scripts/native-test-loader.mjs --test tests/viewport.test.ts tests/database.test.ts tests/database-migration.test.ts
+
+(node:26) ExperimentalWarning: Transform Types is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+✔ SQLite sweep deletes expired report children and keeps independent live quota (3.440031ms)
+✔ SQLite startup fences unfinished work and removes expired records before recovery (24.344106ms)
+✔ SQLite migration adds version metadata to old databases without rewriting results (14.256465ms)
+(node:32) ExperimentalWarning: Transform Types is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+✔ explicit report cleanup is repeatable and keeps quota until its own expiry (3.662819ms)
+✔ transaction failure rolls back all writes and leaves connection usable (2.30014ms)
+(node:33) ExperimentalWarning: Transform Types is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+✔ reading anchor survives content resize without jumping to newest output (1.45841ms)
+✔ clearing a session cancels queued follow-to-bottom output (0.193365ms)
+✔ multiple output events coalesce and explicit LATEST resumes follow (0.16947ms)
+✔ height-only viewport changes retain follow mode at the latest output (0.154118ms)
+✔ user scrolling immediately after auto-follow is not mistaken for programmatic motion (0.449643ms)
+✔ user intent cancels an already queued follow-to-bottom frame (0.24439ms)
+✔ an inline detail opening and closing preserves a paused reading anchor (0.176249ms)
+✔ resize callbacks cannot restore the old anchor during a native Home scroll (160.393971ms)
+✔ explicit inspection preserves its anchor even immediately after scrolling (0.627395ms)
+✔ interacting with a terminal control prevents queued resize follow from moving its click target (0.491374ms)
+✔ newly requested content is aligned at its beginning and growth does not chase its end (0.39334ms)
+✔ a clamped short section holds its achieved position when later paragraphs arrive (0.119667ms)
+✔ manually reaching the current bottom during a reading segment does not re-enable tail chasing (140.818058ms)
+ℹ tests 18
+ℹ suites 0
+ℹ pass 18
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 449.417733

@@ -1,0 +1,30 @@
+{
+  "observer": "Lorana Aurelia",
+  "session": "guest / anonymous",
+  "shell": "peachsh",
+  "protocol": "AIP / 1.0",
+  "theme": "Iris Nocturne",
+  "version": "0.18.1",
+  "ready": "Ready",
+  "remote": "Network checks off",
+  "welcome": "Ah, we’re through! Welcome to Peach Observatory. I’m Snow Peach.",
+  "exposureLead": "You’ve only just opened this page. What’s your browser already told me?",
+  "exposureBody": "Don’t tell me what you’re using yet! Let me guess. If I get it wrong, call me out.",
+  "permissionBoundary": "I’ll ask before checking the network, using AI or trying a device.",
+  "footnote": "These commands show what the page checks. They never run in your shell.",
+  "motd": [
+    "Please keep peach pits out of the terminal. It took me ages to find the last one under Enter.",
+    "If you saw a string of jjjjjj just now… that was my branch resting on the keyboard.",
+    "Three new blossoms on my branch today. Oh, and someone new at the terminal!",
+    "Interplanar link stable. Tried sending a petal through. Still on this side.",
+    "Halfway through the shift log, my pen started blooming. Back to the keyboard."
+  ],
+  "observerLabel": "Observer",
+  "sessionLabel": "Session",
+  "shellLabel": "Shell",
+  "themeLabel": "Theme",
+  "motdLabel": "MOTD",
+  "themeVersion": "IRIS NOCTURNE · {version}",
+  "terminalPath": "~/observatory",
+  "welcomePath": "~/welcome"
+}

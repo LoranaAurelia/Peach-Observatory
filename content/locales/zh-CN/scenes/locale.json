@@ -1,0 +1,19 @@
+{
+  "title": "语言和时区",
+  "kicker": "LANGUAGE & TIME",
+  "lead": "咱想知道，网页怎么选中了这门语言。",
+  "lines": [
+    "{localeInsight}",
+    "{languageLine} {timezoneLine}"
+  ],
+  "reply": "来道难的，猜显卡！",
+  "missing": {
+    "lead": "语言和时区都空着呢。",
+    "lines": [
+      "总不能因为你在看这页，就猜你平常也用中文吧。"
+    ]
+  },
+  "leadVariants": [
+    "换个网站，它会先跟你说哪种语言呢？"
+  ]
+}

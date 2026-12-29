@@ -1,0 +1,35 @@
+{
+  "aiEnabled": false,
+  "provider": "OpenAI",
+  "endpoint": "https://api.openai.com/v1/responses",
+  "model": "",
+  "reasoningEffort": "auto",
+  "policyUrl": "https://platform.openai.com/docs/guides/your-data",
+  "policyVersion": "2026-11-06",
+  "sessionMaxAgeSeconds": 86400,
+  "upstreamTimeoutMs": 90000,
+  "maxCalls": 8,
+  "maxOutputTokens": 4096,
+  "maxInputBytes": 24576,
+  "inputPricePerMillion": 0,
+  "outputPricePerMillion": 0,
+  "maxStageUsd": 0.025,
+  "maxSessionUsd": 0.125,
+  "dailyBudgetUsd": 0,
+  "maxConcurrent": 3,
+  "geoDatabasePath": "",
+  "webrtcStunUrls": [
+    "stun:stun.l.google.com:19302"
+  ],
+  "networkProviders": [
+    "ipquery",
+    "route-cn",
+    "route-de",
+    "route-us",
+    "route-sg",
+    "echo-v4",
+    "echo-v6"
+  ],
+  "aiStartupCheck": true,
+  "aiStartupTimeoutMs": 10000
+}

@@ -1,0 +1,19 @@
+{
+  "title": "Language and time zone",
+  "kicker": "LANGUAGE & TIME",
+  "lead": "I wonder how a site picks a language for you.",
+  "lines": [
+    "{localeInsight}",
+    "{languageLine} {timezoneLine}"
+  ],
+  "reply": "Try a hard one. Guess my GPU!",
+  "missing": {
+    "lead": "Both the language list and time zone came back blank.",
+    "lines": [
+      "Reading this page in English hardly gives away what you usually speak."
+    ]
+  },
+  "leadVariants": [
+    "If you opened another site, which language would it greet you in?"
+  ]
+}

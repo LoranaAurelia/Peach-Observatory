@@ -1,0 +1,19 @@
+{
+  "title": "手指，还是鼠标？",
+  "kicker": "DISPLAY & INPUT",
+  "lead": "轮到咱猜了。你刚才是怎么点进来的呀？",
+  "lines": [
+    "{displayInsight}",
+    "{viewportLine} {preferencesLine}"
+  ],
+  "reply": "再猜猜我平时用哪种语言。",
+  "missing": {
+    "lead": "窗口有多大、能不能触屏，这回都没问出来。",
+    "lines": [
+      "咱可没看见你刚才怎么点的。这题算咱输。"
+    ]
+  },
+  "leadVariants": [
+    "看看这扇窗口，咱再猜一次。"
+  ]
+}

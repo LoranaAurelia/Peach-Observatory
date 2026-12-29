@@ -1,0 +1,1 @@
+Give permissions_summary a brief closing thought about the attempts on record. Missing fields have no entry in this report. You have no raw coordinates, device settings, images, audio or live device state. Skip a recap of each experiment. Avoid pressure to retry or praise for granting access.

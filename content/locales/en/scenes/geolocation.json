@@ -1,0 +1,9 @@
+{
+  "title": "How precise is that dot?",
+  "kicker": "EXPLICIT PERMISSION",
+  "lead": "The location result’s in. Come see.",
+  "lines": [
+    "{permissionLine}"
+  ],
+  "reply": "Back to experiments"
+}

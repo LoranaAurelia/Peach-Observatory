@@ -1,0 +1,20 @@
+{
+  "title": "Without a prompt?",
+  "kicker": "EVIDENCE & BOUNDARIES",
+  "lead": "How many permission boxes have you seen so far?",
+  "lines": [
+    "{findingLine}",
+    "{dataBoundary}"
+  ],
+  "reply": "Show me what the site received.",
+  "missing": {
+    "lead": "I couldn’t read these privacy preferences or permission states.",
+    "lines": [
+      "{findingLine}",
+      "{dataBoundary}"
+    ]
+  },
+  "leadVariants": [
+    "Let me peek at the browser’s permission records."
+  ]
+}

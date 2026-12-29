@@ -1,0 +1,1 @@
+{"networkAvailable": false, "aiEnabled": false, "provider": "OpenAI", "policyUrl": "https://platform.openai.com/docs/guides/your-data", "policyVersion": "2026-11-04", "quotaWindowSeconds": 3600, "sessionMaxAgeSeconds": 86400}

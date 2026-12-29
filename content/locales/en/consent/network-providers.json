@@ -1,0 +1,43 @@
+{
+  "browserData": "Your browser contacts this service directly. It sees your exit IP and headers such as Origin and User-Agent. Requests omit site cookies, the full page URL and your local report.",
+  "regionLimits": "The anonymous API allows 30 queries per exit IP per UTC day, shared by everyone on that IP. No automatic retries after rate limiting. It doesn’t classify VPNs, home, business or hosting networks.",
+  "providers": {
+    "ipquery": {
+      "name": "IPQuery network lookup",
+      "dataSent": "This server sends the public IP of this HTTP connection to IPQuery. It leaves out coordinates, WebRTC addresses and your local report.",
+      "purpose": "Looks up the ASN, network operator, approximate region and the provider’s VPN, proxy and hosting flags.",
+      "limits": "Free, no key required. The provider sets limits. If the request fails or hits a limit, the result stays unknown. No automatic retries."
+    },
+    "route-cn": {
+      "name": "University of Science and Technology of China (USTC) · Mainland China",
+      "regionLabel": "Mainland China",
+      "purpose": "Checks the IPv4 address USTC sees in mainland China. Only the address is requested. This check runs no speed test.",
+      "limits": "Free, no key required. There’s no published fixed limit. Frequent or unusual traffic may trigger a temporary block. No automatic retries, ASN, location or proxy data. Opening the service homepage separately may start a speed test."
+    },
+    "route-de": {
+      "name": "ipapi.is · Germany",
+      "regionLabel": "Germany",
+      "purpose": "Checks the exit IP seen in Germany and reads the ASN, registered organisation and approximate region from the same response."
+    },
+    "route-us": {
+      "name": "ipapi.is · United States",
+      "regionLabel": "United States",
+      "purpose": "Checks the exit IP seen in the US and reads the ASN, registered organisation and approximate region from the same response."
+    },
+    "route-sg": {
+      "name": "ipapi.is · Singapore",
+      "regionLabel": "Singapore",
+      "purpose": "Checks the exit IP seen in Singapore and reads the ASN, registered organisation and approximate region from the same response."
+    },
+    "echo-v4": {
+      "name": "ipify · IPv4",
+      "purpose": "Tries IPv4 and reads the source address the service sees.",
+      "limits": "Free, no key required. The provider sets no quota. Availability and connectivity may vary."
+    },
+    "echo-v6": {
+      "name": "ipify · IPv6",
+      "purpose": "Tries IPv6 and reads the source address the service sees.",
+      "limits": "Free, no key required. This can fail if the current network has no usable IPv6 route, even on a device that supports IPv6."
+    }
+  }
+}

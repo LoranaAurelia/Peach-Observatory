@@ -1,0 +1,122 @@
+{
+  "ua": {
+    "label": "User-Agent",
+    "explanation": "网页读取 navigator.userAgent，得到浏览器自报的类型、版本和系统信息。这些内容可能被缩减，也可能受兼容模式或手动修改影响。"
+  },
+  "platform": {
+    "label": "平台声明",
+    "explanation": "navigator.platform 返回浏览器的平台声明。它主要用于兼容旧网页，不能当作真实硬件架构。"
+  },
+  "uaHints": {
+    "label": "Client Hints",
+    "explanation": "浏览器通过 Client Hints 提供部分系统和浏览器信息。哪些字段可读由浏览器决定；空缺也可能只是当前不支持。"
+  },
+  "worker": {
+    "label": "Worker 对照",
+    "explanation": "在页面和独立 Worker 中分别读取平台、语言等声明，再比较同一次采样的结果。不同之处说明两处声明不一致，原因仍需结合其他线索判断。"
+  },
+  "capabilities": {
+    "label": "浏览器接口",
+    "explanation": "检查浏览器提供了哪些接口，以及页面是否处于安全上下文。接口存在不代表已经授权，也不保证设备可用。"
+  },
+  "screen": {
+    "label": "屏幕",
+    "explanation": "screen 返回以 CSS 像素计算的屏幕尺寸。它和像素比 DPR 都会受系统缩放等因素影响，不能直接当作面板的物理分辨率。"
+  },
+  "viewport": {
+    "label": "视口",
+    "explanation": "innerWidth / innerHeight 是读取时网页窗口内的可用尺寸。之后调整窗口，已显示的历史记录也不会重新测量。"
+  },
+  "input": {
+    "label": "输入方式",
+    "explanation": "读取触控点上限，以及主要指针是否精细、能否悬停。它们能提示操作方式；支持触控的也可能是笔记本电脑。"
+  },
+  "preferences": {
+    "label": "显示偏好",
+    "explanation": "通过 CSS 媒体查询读取深色、对比度、减少动画等设置。网页可以用这些信息调整配色和动效。"
+  },
+  "languages": {
+    "label": "首选语言",
+    "explanation": "navigator.languages 返回浏览器偏好的语言顺序。它能提示阅读习惯，不能确认母语、国籍或族群。"
+  },
+  "timezone": {
+    "label": "时区",
+    "explanation": "Intl.DateTimeFormat 返回运行环境设置的时区。设备可以保留旧设置或手动修改，所以时区不是定位结果。"
+  },
+  "formats": {
+    "label": "本地格式",
+    "explanation": "用固定的日期和数字查看浏览器怎样排版，不读取个人日历或文件。"
+  },
+  "cpu": {
+    "label": "逻辑处理器",
+    "explanation": "hardwareConcurrency 表示浏览器报告的可用逻辑处理器数。它可能受到隐私策略限制，也不是 CPU 型号或物理核心数。"
+  },
+  "memory": {
+    "label": "内存档位",
+    "explanation": "deviceMemory 只给出粗略的内存档位，单位为 GiB；结果可能被取整或限制上限，不能还原精确装机容量。"
+  },
+  "webgl": {
+    "label": "WebGL 图形线索",
+    "explanation": "读取 WebGL 返回的渲染器和图形能力。它可能报告实际图形家族，也可能是软件渲染器、受限信息或 ANGLE 转译层。"
+  },
+  "webgpu": {
+    "label": "WebGPU 能力",
+    "explanation": "查询 WebGPU 适配器返回的信息和能力，部分浏览器会限制这些信息。本页不运行图形压力测试。"
+  },
+  "media": {
+    "label": "媒体格式",
+    "explanation": "canPlayType 表示浏览器认为某种格式能否播放。它不能保证实际播放成功，也不能据此确认硬件解码或流畅度。"
+  },
+  "canvas": {
+    "label": "Canvas 笔迹",
+    "explanation": "在本页绘制两次相同的小图形，分别计算 SHA-256 摘要，再比较结果。这里仅检查本次绘制是否稳定，不上传摘要或进行跨站跟踪。"
+  },
+  "audio": {
+    "label": "离线音频摘要",
+    "explanation": "用 OfflineAudioContext 在内存中生成短音频并计算摘要。过程不使用麦克风，也不会播放声音。"
+  },
+  "fonts": {
+    "label": "字体尺寸比较",
+    "explanation": "比较 6 种预设字体名称的文字尺寸，不扫描全部字体。字形尺寸没有变化，也可能是字体替换或度量相近，不能直接说字体未安装。"
+  },
+  "storage": {
+    "label": "存储配额估计",
+    "explanation": "StorageManager.estimate 返回浏览器为本站估计的存储配额和使用量，不是硬盘总容量或真实剩余空间。"
+  },
+  "privacy": {
+    "label": "隐私意愿",
+    "explanation": "DNT / Global Privacy Control 表达用户的隐私意愿，不能用来检测广告拦截器。cookieEnabled 也只反映一般 Cookie 能力，不保证第三方 Cookie 可用。"
+  },
+  "permissions": {
+    "label": "可查询权限状态",
+    "explanation": "Permissions API 只查询当前权限状态，不会发起授权请求。浏览器支持、页面策略和已有选择都会影响结果。"
+  },
+  "connection": {
+    "label": "网络性能提示",
+    "explanation": "浏览器提供的近期连接表现估计。性能档位不是蜂窝网络制式，往返时延和下行速率也不是本页主动测速的结果。"
+  },
+  "network": {
+    "label": "服务器视角",
+    "explanation": "服务器返回它看到的来源地址、选定请求头和连接信息，并标明观察位置。已配置的本地数据库或另行同意的资料服务可补充 ASN 与粗略地区；转发头只采纳明确受信的代理。"
+  },
+  "webrtc": {
+    "label": "WebRTC 候选地址",
+    "explanation": "同意网络观察后，浏览器会联系清单中的 STUN 服务，收集 WebRTC 可以尝试的连接地址。这不打开摄像头或麦克风，也不连接其他访客。公网 host 和 srflx 候选可显示，但较强的出口差异判断只使用 STUN 返回的 srflx；内网地址、保留地址和 mDNS 名称只计数。候选不等于最终连线，未取得候选也不能证明没有代理。完整公网地址仅在本页使用，不进入恢复进度、导出或 AI 摘要。"
+  },
+  "networkRoutes": {
+    "label": "多点网络回显",
+    "explanation": "同意网络观察后，浏览器会直接访问清单中的回显服务，读取各服务看到的出口。相近时间、同协议族的出口差异可提示分流或多出口；IPv4 与 IPv6 不同本身不说明代理。服务的地区标签不是设备所在地。完整地址仅在本页使用，不进入恢复进度、导出或 AI 摘要；失败只表示这次没有取得结果。"
+  },
+  "geolocation": {
+    "label": "单次定位",
+    "explanation": "请求一次浏览器定位，可能来自 GPS、Wi-Fi 或其他来源。精度值是浏览器报告的估计范围，不是绝对误差保证。"
+  },
+  "camera": {
+    "label": "摄像头轨道",
+    "explanation": "临时开启摄像头，读取可见的设备标签和本次视频轨道设置，随后立即停止。不录制、截图、上传或保存设备标识。"
+  },
+  "microphone": {
+    "label": "麦克风轨道",
+    "explanation": "临时开启麦克风，读取可见标签和本次音频轨道设置，随后立即停止。不录音、识别语音或上传。"
+  }
+}

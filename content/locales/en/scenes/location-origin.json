@@ -1,0 +1,12 @@
+{
+  "coarse": "I only got a rough location. An IP estimate, wireless data or system settings could all draw a circle this wide.",
+  "coordinate": "This dot is close to an exit in {source}, with kilometres of uncertainty. I suspect your browser used a rough IP estimate.",
+  "region": "The rough location falls in {country}. So does an exit we actually used, according to {source}. The location request may have followed that route and picked up an IP estimate.",
+  "country": "The position and an exit both point to {country}, according to {source}. With kilometre-level accuracy, an IP estimate is possible. I haven’t matched a city or coordinates yet.",
+  "explanation": "The location request could have taken another route. That would make the gap to this site’s exit a poor guide to the actual distance.",
+  "sources": {
+    "local": "Local IP database",
+    "ipquery": "IPQuery",
+    "route": "ipapi.is exit data"
+  }
+}

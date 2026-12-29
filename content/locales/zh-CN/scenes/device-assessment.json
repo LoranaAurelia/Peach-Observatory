@@ -1,0 +1,16 @@
+{
+  "androidHints": "Linux……等一下，底下还写着 Android 呢。咱差点让第一行骗过去了。你开了桌面版网站吗？",
+  "androidLinux": "咦，下面怎么还写着 Linux？这两行倒没打架。Android 在平台那一栏也常报 Linux。",
+  "androidTablet": "咱猜是 Android 平板。没看见手机常带的 Mobile 标记，屏幕够宽，也能触控。",
+  "androidUnresolvedShape": "Android 和触控都对上了，不过窗口比较窄，手机和平板这次还不好分。",
+  "androidPointer": "还能悬停或用精细指针。你是不是接了鼠标、触控板，或者开了桌面模式？",
+  "chromeOS": "浏览器报的是 ChromeOS，这一项可以和普通 Linux 分开看。",
+  "chromeOSTouch": "这套 ChromeOS 环境还提供了触控；光看触屏和较大的窗口，很容易把它猜成 Android 平板。",
+  "ipadDesktop": "Macintosh，Safari……诶？这台“Mac”能多点触控，倒不会像鼠标那样悬停。咱改猜 iPad，开着桌面版网站的那种。",
+  "linuxAndroidTablet": "咱看更像开了桌面版浏览的 Android 平板。写着 Linux，可 Chrome 报了移动设备常见的图形系列，再看多点触控和这么宽的显示区域，平板就说得通了。",
+  "linuxAndroidMobile": "写着 Linux，偏偏又是触屏，图形也属于移动系列。再看 Chrome 这一条，咱猜你可能在用 Android 的桌面版浏览。至于手机还是平板，还分不出来。",
+  "linuxTouch": "Linux，手指也能点。咱卡在这儿了……触屏电脑和开了桌面版网站的移动设备，都可能这么报。",
+  "linuxHybrid": "Linux 声明配着触屏、鼠标或悬停能力，可能是触屏电脑，也可能是接了外设的移动环境。系统这项还得看补充声明。",
+  "windowsHybrid": "咱刚写完“Windows 电脑”，往下一看，居然还能用手指点。你用的是触屏电脑，还是那种能变成平板的二合一设备呀？",
+  "androidTabletHint": "补充设备形态写的是平板，触控也对上了。哪怕现在只开着一个小窗口，咱还是会先猜 Android 平板。"
+}

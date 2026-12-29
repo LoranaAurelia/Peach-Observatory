@@ -1,0 +1,36 @@
+{
+  "levels": {
+    "unknown": {
+      "label": "Undetermined",
+      "description": "Too little evidence for a reliable comparison."
+    },
+    "conflict": {
+      "label": "Conflicting",
+      "description": "The records disagree. Both accounts are shown."
+    },
+    "possible": {
+      "label": "Possible",
+      "description": "Some clues fit. Other explanations fit too."
+    },
+    "likely": {
+      "label": "Likely",
+      "description": "Several clues agree, though settings or context may skew them."
+    },
+    "conditional": {
+      "label": "Strong if confirmed",
+      "description": "The evidence is strong under the listed assumptions. Those assumptions still need checking."
+    },
+    "observed": {
+      "label": "Observed",
+      "description": "Read directly or calculated locally this time. Accuracy depends on the source."
+    }
+  },
+  "labels": {
+    "conditions": "Assumptions",
+    "counterEvidence": "Doubts and counterevidence",
+    "evidence": "sources",
+    "legacy": "Older finding · confidence ungraded",
+    "detail": "Show assumptions and doubts"
+  },
+  "redacted": "Some supporting records were omitted from the save, so this finding can’t be checked again."
+}

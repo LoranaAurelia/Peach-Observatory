@@ -1,0 +1,12 @@
+{
+  "switchLabel": "中文",
+  "switchTitle": "切换到简体中文",
+  "aiResume": "This AI report was written in Chinese. Switch to Chinese to resume without regenerating it.",
+  "brand": {
+    "projectName": "Peach Observatory",
+    "projectSubtitle": "AIRISUTEK",
+    "pageTitle": "Peach Observatory · AirisuTek",
+    "description": "Join Snow Peach at the Iris Terminal and see what a browser tells a site before you say hello.",
+    "terminalCaption": "Iris Terminal"
+  }
+}

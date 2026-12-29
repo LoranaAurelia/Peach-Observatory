@@ -1,0 +1,20 @@
+{
+  "title": "没弹窗，也能读到吗？",
+  "kicker": "EVIDENCE & BOUNDARIES",
+  "lead": "刚才弹过几次授权框呀？",
+  "lines": [
+    "{findingLine}",
+    "{dataBoundary}"
+  ],
+  "reply": "我想看看网站那头收到了什么。",
+  "missing": {
+    "lead": "这几项隐私设置和权限状态都没读到。",
+    "lines": [
+      "{findingLine}",
+      "{dataBoundary}"
+    ]
+  },
+  "leadVariants": [
+    "咱翻翻浏览器里的权限记录。"
+  ]
+}

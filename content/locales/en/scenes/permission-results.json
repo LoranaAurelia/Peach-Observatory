@@ -1,0 +1,24 @@
+{
+  "unavailableLead": "No usable result from this experiment.",
+  "restored": "Sensitive values were left out of the save, so I can’t recreate that reading. You can start a fresh check yourself.",
+  "unattempted": "No record of that experiment here. Pick it from the list to try it, or carry on.",
+  "unknown": "I couldn’t tell which step failed. Details has the status and source. You can try again or carry on.",
+  "reasons": {
+    "insecure_context": "The browser requires a secure context for this API. Try HTTPS or localhost. This page didn’t request device or location access.",
+    "NotFoundError": "No matching device found. Check the connection and selected system input, or skip this one.",
+    "DevicesNotFoundError": "No matching device found. Check the connection and selected system input, or skip this one.",
+    "NotReadableError": "The device couldn’t be read. Another app or a system restriction may be in the way. Retry or carry on.",
+    "TrackStartError": "The device couldn’t start. Another app or a system restriction may be in the way. Retry or carry on.",
+    "OverconstrainedError": "The device couldn’t offer these settings. Try another input or skip this one.",
+    "position_unavailable": "The browser couldn’t get a fix, so I have no coordinates. Give it a moment if you’d like to try again."
+  },
+  "statuses": {
+    "unsupported": "This browser didn’t offer the API. It could be missing or hidden. Feel free to skip it.",
+    "unavailable": "This check is unavailable. Details has the status and source. Try later or carry on.",
+    "not_allowed": "Access wasn’t granted. The browser may have blocked it on its own. We can skip this one.",
+    "timeout": "Hmm… time’s up and no reply. I’ll leave that line blank.",
+    "error": "Oh, something went wrong. I left the status in Details. You can retry or skip it.",
+    "cancelled": "Okay, I’ve stopped waiting. Everything we found earlier is still here.",
+    "skipped": "Skipped. You can pick it from the list if you get curious later."
+  }
+}

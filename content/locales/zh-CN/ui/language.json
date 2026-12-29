@@ -1,0 +1,12 @@
+{
+  "switchLabel": "English",
+  "switchTitle": "Switch to English",
+  "aiResume": "这份 AI 报告是用英文写的。切回英文就能接着读，不会重新生成。",
+  "brand": {
+    "projectName": "桃枝观测室",
+    "projectSubtitle": "PEACH OBSERVATORY",
+    "pageTitle": "桃枝观测室 · AirisuTek",
+    "description": "与雪桃一起，看看浏览器向世界透露了什么。由 AirisuTek 鸢尾兰终端呈现的浏览器隐私观察故事。",
+    "terminalCaption": "鸢尾兰终端"
+  }
+}

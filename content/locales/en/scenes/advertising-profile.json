@@ -1,0 +1,164 @@
+{
+  "kicker": "Profile & feed simulator",
+  "title": "What would a site put on your front page?",
+  "description": "Pretend you’ve just arrived. You haven’t typed a single letter in the search box. Let me lay out your feed anyway.",
+  "groups": {
+    "hardware": "Device & graphics",
+    "locale": "Language & time zone",
+    "network": "Network exit"
+  },
+  "empty": "No matching tags.",
+  "toggleHint": "Switch off a clue and see which stories move. Your readings stay put.",
+  "reset": "Restore all clues",
+  "recommendationsTitle": "In your feed",
+  "evidenceLabel": "Why this guess?",
+  "reasoningLabel": "What tipped me off",
+  "caveatLabel": "Where I could be wrong",
+  "localNotice": "This is a local demo. It serves no ads. Changing the clues reshuffles the feed without calling AI again.",
+  "close": "Hide demo",
+  "summaries": {
+    "generic": "I couldn’t make a tag out of those readings. Want to see the default feed?",
+    "premium": "Ooh, a fancy GPU! And just like that, here come the monitor ads. What if you finished building your setup yesterday?",
+    "software": "It saw “software rendering” and went straight for guides on drivers, acceleration and remote desktops.",
+    "combined": "You haven’t searched for a thing. You’ve already picked up {count} {count|tag|tags}. Which story do you think will make it to the top?",
+    "disabled": "All the clues are off. Let’s see who’s still on the front page.",
+    "unavailable": "No readings for these clues. Here’s the general feed."
+  },
+  "tags": {
+    "premium": {
+      "title": "Hardware upgrades get the spotlight",
+      "evidence": "I spotted {model}. {capacity}",
+      "reason": "The site takes your graphics card as a hint about your budget. Pricey monitors, keyboards, mice and headphones start showing up.",
+      "caveat": "What if you borrowed it, bought it used or got it from work? Even if you picked it yourself, you might be done shopping."
+    },
+    "software": {
+      "title": "Remote desktop and performance tips",
+      "evidence": "The graphics API reported a software renderer.",
+      "reason": "The feed guesses you might want help with graphics acceleration or remote access and puts those guides first.",
+      "caveat": "Maybe you just switched off acceleration. A local computer can use software rendering too."
+    },
+    "mobile": {
+      "title": "Phone cases and mobile games",
+      "evidence": "The mobile browser and touch support point to a phone.",
+      "reason": "From “has a phone” to “loves mobile games”… Hey, didn’t we skip a question?",
+      "caveat": "A tablet in split view or a desktop emulating a phone can look like this."
+    },
+    "pc": {
+      "title": "PC games and creative tools",
+      "evidence": "The graphics API reported {model}.",
+      "reason": "Games, hardware and creative apps get first dibs. The site’s barely met your device. It still has no idea what you do with it.",
+      "caveat": "You could be on a work PC looking up one tiny thing in the docs."
+    },
+    "chinese": {
+      "title": "Chinese content first",
+      "evidence": "Your browser puts {language} first{timezone}.",
+      "reason": "One tutorial, several translations. It picks the Chinese one, then sends you to a Chinese discussion board too.",
+      "caveat": "That setting could be temporary or left over from someone else."
+    },
+    "regional": {
+      "title": "Stories from {country}",
+      "evidence": "{source} puts the HTTP exit in {country}.",
+      "reason": "News, shops and trending topics near the exit move up the list.",
+      "caveat": "A proxy could give you a whole feed about somewhere else."
+    },
+    "network": {
+      "title": "Networking tools move up",
+      "evidence": "{evidence}",
+      "reason": "Route differences or a provider label gave proxy, networking and troubleshooting guides a boost.",
+      "caveat": "A work network or automatic split routing could leave the same clues."
+    },
+    "tablet": {
+      "title": "Tablet accessories and big-screen apps",
+      "evidence": "{evidence}",
+      "reason": "Keyboard cases, styluses and tablet apps come first, with drawing and note-taking close behind.",
+      "caveat": "I haven’t even asked if you draw. It hasn’t checked if that pen works with your tablet, either."
+    },
+    "crossRegion": {
+      "title": "Chinese content across regions",
+      "evidence": "{evidence}",
+      "reason": "Language, time zone and exit regions suggest you might use services across borders. Chinese forums, international services and routing tips end up side by side.",
+      "caveat": "A clock left unchanged after travel or a remote desktop can look similar. Your actual route is still a guess."
+    }
+  },
+  "capacity": "The same sample gave me {cpu} {cpu|logical processor|logical processors} and a memory bracket of about {memory} GiB.",
+  "timezone": ", with the clock set to {timezone}",
+  "networkEvidence": {
+    "route": "Public exits or candidate paths differed within one IP family.",
+    "provider": "IPQuery gave the HTTP exit at least one VPN, proxy or Tor flag."
+  },
+  "recommendations": {
+    "premiumHardware": {
+      "title": "New high-refresh monitor? Settings worth changing in game",
+      "body": "A high-end graphics match brought monitors and game settings to the front page."
+    },
+    "premiumAccessories": {
+      "title": "From keyboard to monitor, what does a whole setup cost?",
+      "body": "One GPU model and it’s already suggesting pricey accessories. Did anyone ask your budget?"
+    },
+    "pc": {
+      "title": "Gaming and video editing on one PC — how much VRAM for each?",
+      "body": "A likely PC was enough to push this above a phone tutorial."
+    },
+    "mobile": {
+      "title": "How to trim the first two seconds off a video on your phone",
+      "body": "It looks like a phone, so the feed picked something you can follow with a fingertip."
+    },
+    "software": {
+      "title": "Why is my CPU drawing the page with acceleration on?",
+      "body": "Software rendering gave drivers, acceleration and remote desktop guides a boost."
+    },
+    "chinese": {
+      "title": "Where’s the Chinese version of this menu?",
+      "body": "Chinese comes first in the language list, so Chinese guides and discussions get a head start."
+    },
+    "regional": {
+      "title": "What’s everyone talking about around here?",
+      "body": "If your connection took a detour, your local news might have gone abroad before you did."
+    },
+    "network": {
+      "title": "Why does my IP change from site to site?",
+      "body": "The connection results or provider flags moved network tools and troubleshooting up the list."
+    },
+    "generic": {
+      "title": "What’s new today?",
+      "body": "No active tags to filter by. Here’s something for everyone."
+    },
+    "explore": {
+      "title": "Will a peach pit sprout in a flowerpot?",
+      "body": "Ahem. I slipped this one in myself. Everyone says peach pits are tricky. I want to see what the comments say."
+    },
+    "tablet": {
+      "title": "Tablet notes — keyboard or stylus?",
+      "body": "It guessed tablet, so the stylus beat the phone case."
+    },
+    "crossRegion": {
+      "title": "Travelling? Why your streaming library changed",
+      "body": "Your language, clock and exit region didn’t quite line up. The feed picked a Chinese guide to using services abroad."
+    }
+  },
+  "sources": {
+    "localDatabase": "Local IP database",
+    "ipquery": "IPQuery"
+  },
+  "stepsLabel": "Profile and feed steps",
+  "tagsStep": "How sites tag me",
+  "feedStep": "My sample feed",
+  "nextFeed": "Show me my feed",
+  "backTags": "Why these picks?",
+  "toggleTitle": "Try different clues",
+  "groupsLabel": "Clues used for this feed",
+  "combinations": {
+    "chineseHardware": "Choppy video — which setting should I try first?",
+    "chineseHardwareReason": "I paired two clues. The device picked the topic, then the language list picked a Chinese guide.",
+    "modelTitle": "Which settings hit {model} the hardest?",
+    "modelReason": "With just “PC” I’d have to pick a broad topic. With {model}, I can put the name right in the headline.",
+    "chineseModelTitle": "Tuning {model} — tested settings with Chinese menu screenshots",
+    "mobileTitle": "What can you do one-handed on {system}?",
+    "crossRegion": "I found a regional mismatch too. {context} That could bring Chinese content and services from another region into the same feed."
+  },
+  "tabletEvidence": "The tablet flag, wide display and touch input all showed up together.",
+  "aiLabel": "Snow Peach · AI commentary",
+  "aiNotice": "These two passages came with the report. The feed is a local simulation with no ads. Switching views won’t call AI again.",
+  "localDetails": "Show tags and examples",
+  "changedSignals": "Clues changed. The feed below reflects your new selection."
+}

@@ -1,0 +1,122 @@
+{
+  "ua": {
+    "label": "User-Agent",
+    "explanation": "navigator.userAgent gives the browser’s own description of its family, version and OS. It may be shortened, edited or adjusted for compatibility."
+  },
+  "platform": {
+    "label": "Platform",
+    "explanation": "navigator.platform is a legacy compatibility string. It may differ from the actual hardware architecture."
+  },
+  "uaHints": {
+    "label": "Client Hints",
+    "explanation": "Client Hints expose selected browser and OS details. Each browser chooses which fields to share and may lack support for some."
+  },
+  "worker": {
+    "label": "Worker comparison",
+    "explanation": "Compares platform and language declarations from the page and a separate Worker in the same run. A difference tells us where they disagree. Other clues may help explain why."
+  },
+  "capabilities": {
+    "label": "Browser APIs",
+    "explanation": "Checks available APIs and whether the page has a secure context. An API can exist even when permission or hardware is missing."
+  },
+  "screen": {
+    "label": "Screen",
+    "explanation": "screen reports dimensions in CSS pixels. System scaling can affect both these numbers and the device pixel ratio (DPR). The panel’s physical resolution may differ."
+  },
+  "viewport": {
+    "label": "Viewport",
+    "explanation": "innerWidth and innerHeight describe the space inside the browser window at the time of the check. Resizing won’t change this snapshot."
+  },
+  "input": {
+    "label": "Input",
+    "explanation": "Checks the touch point limit, primary pointer precision and hover support. Even a laptop can have a touchscreen."
+  },
+  "preferences": {
+    "label": "Display preferences",
+    "explanation": "CSS media queries reveal settings like dark mode, contrast and reduced motion. Sites can adapt their colours and effects accordingly."
+  },
+  "languages": {
+    "label": "Preferred languages",
+    "explanation": "navigator.languages lists languages in order of preference. It hints at reading habits, but says little about native language, nationality or ethnicity."
+  },
+  "timezone": {
+    "label": "Time zone",
+    "explanation": "Intl.DateTimeFormat reports the configured time zone. It may be set by hand or left over from a trip."
+  },
+  "formats": {
+    "label": "Local formats",
+    "explanation": "Formats a fixed date and number to see how they appear. No calendars or personal files are read."
+  },
+  "cpu": {
+    "label": "Logical processors",
+    "explanation": "hardwareConcurrency reports how many logical processors the browser makes available. Privacy limits can lower this count. CPU model and physical core count remain unknown."
+  },
+  "memory": {
+    "label": "Memory bracket",
+    "explanation": "deviceMemory gives a rough bracket in GiB. The browser can round or cap it, so installed RAM may differ."
+  },
+  "webgl": {
+    "label": "WebGL renderer",
+    "explanation": "Reads the WebGL renderer and capabilities. These might describe a graphics family, software rendering, a limited string or the ANGLE translation layer."
+  },
+  "webgpu": {
+    "label": "WebGPU support",
+    "explanation": "Reads the adapter details and capabilities WebGPU exposes. Some browsers restrict these. No stress test runs."
+  },
+  "media": {
+    "label": "Media formats",
+    "explanation": "canPlayType estimates whether a format might play. Playback, smoothness and hardware decoding still depend on the actual file and device."
+  },
+  "canvas": {
+    "label": "Canvas strokes",
+    "explanation": "Draws a small image twice and compares the SHA-256 digests. This checks consistency within this run. The digests stay here and are never used for cross-site tracking."
+  },
+  "audio": {
+    "label": "Offline audio",
+    "explanation": "OfflineAudioContext generates a short sound in memory for a digest. It never plays or uses your microphone."
+  },
+  "fonts": {
+    "label": "Font metrics",
+    "explanation": "Compares text dimensions for six preset font names. There’s no full font scan. Substitution or similar metrics may hide differences even when a font is installed."
+  },
+  "storage": {
+    "label": "Storage estimate",
+    "explanation": "StorageManager.estimate reports this site’s estimated quota and usage. Your disk capacity and free space remain private."
+  },
+  "privacy": {
+    "label": "Privacy signals",
+    "explanation": "DNT and Global Privacy Control express privacy choices. They can’t detect ad blockers. cookieEnabled reports general cookie support, which can differ from third-party cookie access."
+  },
+  "permissions": {
+    "label": "Permission status",
+    "explanation": "The Permissions API queries current states without requesting access. Support, page policies and earlier choices can influence the result."
+  },
+  "connection": {
+    "label": "Connection hints",
+    "explanation": "The browser estimates recent performance. Its speed category can differ from the radio technology. Round-trip time and downlink estimates come from the browser, with no speed test here."
+  },
+  "network": {
+    "label": "Server view",
+    "explanation": "The server reports its vantage point, source address, selected headers and connection details. A local database or an optional lookup may add an ASN and approximate region. Only explicitly trusted proxies supply forwarding headers."
+  },
+  "webrtc": {
+    "label": "WebRTC candidates",
+    "explanation": "With your consent, the browser asks the listed STUN services for possible WebRTC addresses without opening the camera, microphone or a connection to another visitor. Public host and srflx candidates may appear. Only STUN’s srflx results support the stronger exit comparison. Private, reserved and mDNS entries are counted only. A candidate may never be used. A proxy is still possible even if no candidates appear. Full public addresses stay out of saves, exports and AI summaries."
+  },
+  "networkRoutes": {
+    "label": "Exit comparison",
+    "explanation": "With consent, the browser asks the listed services which exit they see. Different exits in the same IP family at about the same time can suggest split routing or multiple exits. IPv4 and IPv6 naturally differ. An endpoint’s country describes the service. Full addresses stay here, outside saves, exports and AI summaries. A failed request leaves that result open."
+  },
+  "geolocation": {
+    "label": "One-time location",
+    "explanation": "Requests one position from the browser. It may use GPS, Wi-Fi or other sources. Accuracy is an estimated radius. Actual error can vary."
+  },
+  "camera": {
+    "label": "Camera track",
+    "explanation": "Briefly opens the camera, reads visible labels and track settings, then stops it immediately. No recording, screenshots, uploads or saved device IDs."
+  },
+  "microphone": {
+    "label": "Microphone track",
+    "explanation": "Briefly opens the microphone, reads visible labels and track settings, then stops it immediately. No recording, transcription or uploads."
+  }
+}

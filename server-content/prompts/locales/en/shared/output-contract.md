@@ -1,0 +1,3 @@
+Return one JSON object matching the supplied schema. The only top-level field is scenes. Produce exactly one entry per requested sceneId in sceneIds order. Each scene contains sceneId, intro, analysis, outro, factRefs and findingRefs. Each analysis paragraph contains text, factRefs and findingRefs. Leave intro and outro empty when there is no useful framing. Use an empty analysis only if there is nothing useful to say. Schema limits are ceilings.
+
+Use only IDs in that scene’s referenceScope. Include all paragraph references in the scene references. Transitions and reactions can use empty lists. Acknowledge gaps briefly without making up readings. Use plain text in English without Markdown, code fences, extra fields, internal metadata or logs.

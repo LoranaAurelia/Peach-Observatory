@@ -1,0 +1,19 @@
+{
+  "title": "Your browser says hello",
+  "kicker": "SELF-REPORTED IDENTITY",
+  "lead": "Let’s see what name it gave me.",
+  "lines": [
+    "{identityLine}",
+    "{platformLine}"
+  ],
+  "reply": "Phone or computer? Take a guess.",
+  "missing": {
+    "lead": "Oh? No names for the OS or the browser.",
+    "lines": [
+      "Stumped on the very first question… Good thing I’ve got a few other tricks."
+    ]
+  },
+  "leadVariants": [
+    "I was just about to ask your name. Your browser beat you to it."
+  ]
+}

@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="zh-CN">
+  <meta charset="utf-8" /><title>中国端点 CORS 兼容性验证</title
+  ><style>
+    body {
+      font: 16px sans-serif;
+      margin: 30px;
+      background: #211b29;
+      color: #eee;
+    }
+    button {
+      padding: 12px;
+    }
+    pre {
+      white-space: pre-wrap;
+    }
+  </style>
+  <h1>中国端点 CORS 兼容性验证</h1>
+  <p>
+    仅供开发测试。点击后浏览器直接请求 中国科学技术大学 的公开 IP 回显接口（不运行测速，不请求 ISP
+    查询）；该服务会看到测试浏览器的出口 IP 与常规请求头，不发送本站 Cookie。
+  </p>
+  <button id="run">测试 中国科学技术大学 出口接口</button>
+  <pre id="result">尚未请求</pre>
+  <script type="module">
+    const button = document.querySelector('#run'),
+      result = document.querySelector('#result');
+    button.onclick = async () => {
+      button.disabled = true;
+      result.textContent = '请求中';
+      try {
+        const r = await fetch('https://test.ustc.edu.cn/backend/getIP.php?cors=true', {
+          mode: 'cors',
+          credentials: 'omit',
+          referrerPolicy: 'no-referrer',
+          redirect: 'error',
+          signal: AbortSignal.timeout(8000),
+        });
+        const text = (await r.text()).slice(0, 2048);
+        result.textContent = JSON.stringify(
+          { status: r.status, type: r.type, body: text },
+          null,
+          2,
+        );
+      } catch (e) {
+        result.textContent = String(e);
+      } finally {
+        button.disabled = false;
+      }
+    };
+  </script>
+</html>

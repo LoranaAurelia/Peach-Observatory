@@ -1,0 +1,16 @@
+{
+  "androidHints": "Linux… Wait a second, it says Android down here! That first line nearly got me. Did you ask for the desktop site?",
+  "androidLinux": "Huh, Linux too? Those two get along fine. Android often puts Linux in the platform field.",
+  "androidTablet": "My guess is an Android tablet. Plenty of room, touch support and no sign of the Mobile tag phones usually carry.",
+  "androidUnresolvedShape": "Android and touch, yes. With a window this narrow, I’m torn between a phone and a tablet.",
+  "androidPointer": "And there’s hover or a fine pointer. Did you plug in a mouse, add a trackpad or switch to desktop mode?",
+  "chromeOS": "The browser says ChromeOS. That’s enough to give it its own line beside Linux.",
+  "chromeOSTouch": "Touch on ChromeOS too! Going by the roomy window and touchscreen alone, I might have guessed Android tablet.",
+  "ipadDesktop": "Macintosh, Safari… Hm? This “Mac” takes several fingers at once and doesn’t hover like a mouse. I’m changing my guess to an iPad asking for the desktop site.",
+  "linuxAndroidTablet": "I’m leaning towards an Android tablet in desktop mode. It says Linux, yet Chrome reports mobile graphics. Add multitouch and all that screen space and a tablet fits quite nicely.",
+  "linuxAndroidMobile": "Linux with a touchscreen and mobile graphics. With Chrome in the mix, I wonder if Android is asking for a desktop page. Phone or tablet, though? That’s a toss-up.",
+  "linuxTouch": "Linux, and you can tap the screen. Hmm… a touchscreen PC and a mobile device requesting a desktop site could both tell me that.",
+  "linuxHybrid": "Linux, touch and a mouse or hover. A touchscreen PC or a mobile device with accessories could fit. I’d need another clue about the OS.",
+  "windowsHybrid": "I’d just written “Windows PC” when I spotted touch support. Is it a touchscreen computer or one of those two-in-ones that folds into a tablet?",
+  "androidTabletHint": "The extra hints say tablet and touch agrees. Even in a little window I’d still pick an Android tablet."
+}

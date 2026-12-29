@@ -1,0 +1,19 @@
+{
+  "title": "Who drew this terminal?",
+  "kicker": "RENDERING & CAPABILITIES",
+  "lead": "What did the browser use to draw these letters?",
+  "lines": [
+    "{hardwareInsight}",
+    "{gpuLine}"
+  ],
+  "reply": "Wait, what about permissions?",
+  "missing": {
+    "lead": "I couldn’t even get the renderer’s name this time.",
+    "lines": [
+      "No luck picking out the hardware. Details has the result of each check."
+    ]
+  },
+  "leadVariants": [
+    "Let me rummage through the tools that drew this page."
+  ]
+}

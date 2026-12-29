@@ -1,0 +1,28 @@
+services:
+  peach-observatory:
+    build: .
+    restart: unless-stopped
+    read_only: true
+    ports:
+      - '127.0.0.1:3000:3000'
+    environment:
+      NODE_ENV: production
+      AIRISU_ORIGIN: ${AIRISU_ORIGIN:?Set AIRISU_ORIGIN to your HTTPS origin}
+      AIRISU_ORIGIN_TOKEN: ${AIRISU_ORIGIN_TOKEN:-}
+      OPENAI_API_KEY: ${OPENAI_API_KEY:-}
+      AIRISU_MODEL: ${AIRISU_MODEL:-}
+      AIRISU_AI_ENABLED: ${AIRISU_AI_ENABLED:-}
+      AIRISU_AI_PROXY_URL: ${AIRISU_AI_PROXY_URL:-}
+      AIRISU_AI_PROXY_USERNAME: ${AIRISU_AI_PROXY_USERNAME:-}
+      AIRISU_AI_PROXY_PASSWORD: ${AIRISU_AI_PROXY_PASSWORD:-}
+      AIRISU_HMAC_SECRET: ${AIRISU_HMAC_SECRET:-}
+      AIRISU_PREVIOUS_HMAC_SECRET: ${AIRISU_PREVIOUS_HMAC_SECRET:-}
+    volumes:
+      - ./config:/app/config:ro
+    tmpfs:
+      - /app/runtime:uid=1000,gid=1000,mode=0700
+      - /tmp:uid=1000,gid=1000,mode=1777,size=67108864
+    security_opt:
+      - no-new-privileges:true
+    cap_drop:
+      - ALL

@@ -1,0 +1,6 @@
+{
+  "provider": "CDN and delivery service",
+  "policy": "Service data policy",
+  "visibility": "If this service decrypts and forwards HTTPS traffic, it sees your source IP, site cookies and the API requests and responses it forwards. Any summaries or network results you agree to send may pass through it too.",
+  "localBoundary": "Your full local report in standard mode stays on this device. The site operator and service providers manage their own proxy, CDN and origin logs. This page can’t clear those logs."
+}

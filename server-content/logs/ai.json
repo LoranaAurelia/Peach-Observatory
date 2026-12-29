@@ -1,0 +1,17 @@
+{
+  "AI_INVALID": "响应已收到，但未通过本程序校验；查看 validationReason、sceneId、field 和 validationHint。此错误不表示模型不支持 Responses / JSON Schema。",
+  "AI_AUTH": "上游认证失败：检查 OPENAI_API_KEY 是否已传入当前进程、是否有效。",
+  "AI_ACCESS": "上游拒绝访问：检查账号、项目权限与服务器出口地区。",
+  "AI_MODEL": "模型或接口未找到：检查 AIRISU_MODEL 及模型访问权限。",
+  "AI_REQUEST": "上游拒绝请求参数：检查模型、reasoningEffort 与结构化输出支持。",
+  "AI_RATE_LIMIT": "上游返回 429：可能为速率限制或余额/额度不足；用请求编号在服务商控制台核对。",
+  "AI_UPSTREAM": "AI 上游服务异常。",
+  "AI_TIMEOUT": "请求超时：检查出口网络、代理及上游响应耗时。",
+  "AI_CONNECTION": "连接未完成：检查 DNS、TLS、服务器出口及代理配置。",
+  "AI_CANCELLED": "请求已取消。",
+  "AI_PROXY_AUTH": "代理认证失败：检查代理账号密码及认证方式。",
+  "AI_REDIRECT": "上游或代理要求重定向，已停止；不向其他地址转发报告和密钥。",
+  "AI_OUTPUT_LIMIT": "生成达到 maxOutputTokens 限制，未得到完整结果。",
+  "AI_REFUSED": "上游拒绝生成本次内容。",
+  "AI_STORAGE": "生成结果保存失败：检查临时数据库与磁盘。"
+}

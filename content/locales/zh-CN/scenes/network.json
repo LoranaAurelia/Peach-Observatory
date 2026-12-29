@@ -1,0 +1,17 @@
+{
+  "title": "网站看见的出口",
+  "kicker": "SERVER OBSERVATION",
+  "lead": "咱到收信的那一头看看。",
+  "lines": [
+    "{networkInsight}",
+    "{networkLocationLine}",
+    "{networkBoundaryLine}"
+  ],
+  "reply": "我想看看还有哪些实验。",
+  "missing": {
+    "lead": "这次没拿到可用的网络结果。",
+    "lines": [
+      "咱把请求逐条列在详情里了，点开就能看哪一步没走通。"
+    ]
+  }
+}

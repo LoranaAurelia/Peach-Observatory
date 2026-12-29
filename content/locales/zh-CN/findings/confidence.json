@@ -1,0 +1,36 @@
+{
+  "levels": {
+    "unknown": {
+      "label": "尚无法判断",
+      "description": "依据不足，或几份记录无法可靠比较。"
+    },
+    "conflict": {
+      "label": "证据有冲突",
+      "description": "相关记录互相对不上，暂时保留两边说法。"
+    },
+    "possible": {
+      "label": "一种可能",
+      "description": "有一些支持线索，也存在其他合理解释。"
+    },
+    "likely": {
+      "label": "较可能",
+      "description": "几条线索支持同一种解释，但设置或环境仍可能造成偏差。"
+    },
+    "conditional": {
+      "label": "有条件高可信",
+      "description": "列出的前提成立时，依据较强；这些前提还没有独立核实。"
+    },
+    "observed": {
+      "label": "直接读到",
+      "description": "本次接口直接返回或本地算出的结果；现实中是否如此，仍取决于来源是否准确。"
+    }
+  },
+  "labels": {
+    "conditions": "成立条件",
+    "counterEvidence": "疑点与相反线索",
+    "evidence": "条依据",
+    "legacy": "旧版判断，可信度未分级",
+    "detail": "查看成立条件与疑点"
+  },
+  "redacted": "支持这项判断的部分原始记录未保留，不能在恢复记录中重新核验。"
+}

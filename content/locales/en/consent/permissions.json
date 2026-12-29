@@ -1,0 +1,26 @@
+{
+  "title": "Curious about any of these?",
+  "dialogue": "Pick one to read what it does. I’ll wait for you to say yes before we try it. Or we can go straight to the big reveal!",
+  "geolocation": {
+    "title": "One-time location",
+    "body": "Your browser requests your location once. This page shows coordinates and accuracy, plus distance if exit data is available. AI mode sends the accuracy radius, a guess at the source and a distance summary. Coordinates and place names stay out of the AI request.",
+    "lookupTitle": "Who gets my coordinates for a place lookup?",
+    "lookupBody": "Only “Locate and look up place” sends live coordinates straight from your browser to BigDataCloud. It also sees the lookup’s exit IP and may pair the two anonymously to improve IP geolocation.",
+    "lookupLimits": "We show the most specific area returned, usually a city, district, village or neighbourhood. We won’t guess a shop, street number or home address. If location fails, you cancel or you restore a save, we won’t substitute an IP estimate.",
+    "retention": "Coordinates and place names stay out of saves and default exports. BigDataCloud handles the data it receives under its own policy. This page can’t delete it there.",
+    "lookupButton": "Locate and look up place",
+    "localButton": "Coordinates only",
+    "providerDocs": "About this service",
+    "providerPrivacy": "Privacy policy"
+  },
+  "camera": {
+    "title": "Camera settings",
+    "body": "With permission, your camera briefly turns on and the indicator may light up. The page reads settings and labels, then stops the stream. It takes no photos and never records, analyses or uploads video. AI mode sends resolution, frame rate, facing direction, device category and whether a label exists. It omits the device name."
+  },
+  "microphone": {
+    "title": "Microphone settings",
+    "body": "With permission, your microphone briefly turns on. The page reads settings and labels, then stops the stream. It never records, transcribes or uploads audio. AI mode sends sample rate, channels, noise suppression, echo cancellation, device category and whether a label exists. It omits the device name."
+  },
+  "cancel": "Cancelling or timing out stops this page from waiting. Your browser’s prompt may stay open. If you allow access later, any late camera or microphone stream stops immediately.",
+  "current": "Current permission"
+}

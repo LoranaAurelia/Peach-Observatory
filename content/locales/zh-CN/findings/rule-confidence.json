@@ -1,0 +1,50 @@
+{
+  "device": {
+    "conditions": ["浏览器声明、输入和显示线索来自同组有效采样"],
+    "counterEvidence": ["设备模拟、远程会话或修改声明可能形成相同组合"]
+  },
+  "desktopMobile": {
+    "conditions": ["桌面式声明、移动图形标记和触控同时出现"],
+    "counterEvidence": ["特殊设备、兼容模式或修改声明也能解释这个组合"]
+  },
+  "locale": {
+    "conditions": ["首选中文与东八区设置来自同组采样"],
+    "counterEvidence": ["语言和时区可手动修改，也可能在旅行时保持不变"]
+  },
+  "geoRoute": {
+    "conditions": ["有可用的出口地理资料，且与设备时区采样时间相近"],
+    "counterEvidence": ["运营商出口跨时区、夏令时差异、设备设置或数据库标注误差也会产生差异"]
+  },
+  "rtcRoute": {
+    "conditions": ["比较的是相近时间内、同地址族的实际公网 STUN 候选与 HTTP 来源"],
+    "counterEvidence": ["候选未必是最终连线，多出口或转发配置误差也可能造成差异"]
+  },
+  "echoRoute": {
+    "conditions": ["多个实际成功返回的同地址族出口读数来自相近时间"],
+    "counterEvidence": ["多出口、多网卡或服务端转发配置差异也需要考虑"]
+  },
+  "provider": {
+    "conditions": ["IPQuery 记录对应本次同一 HTTP 公网地址与相近查询时间"],
+    "counterEvidence": ["提供方数据库可能误报、滞后或把共享出口统一分类"]
+  },
+  "worker": {
+    "conditions": ["比较同次采样中页面与 Worker 的相同语义字段"],
+    "counterEvidence": ["浏览器兼容实现或不同环境策略也可能造成分歧"]
+  },
+  "geoConflict": {
+    "conditions": ["两份资料指向同一 HTTP 出口地址"],
+    "counterEvidence": ["更新周期与地址分配变化可能造成不同地理标注"]
+  },
+  "observed": {
+    "conditions": ["结论只描述本次实际接口读数或已执行比较"],
+    "counterEvidence": ["一次采样不能代表其他会话、其他目标或永久状态"]
+  },
+  "noConflict": {
+    "conditions": ["只覆盖本次已有且可比较的证据"],
+    "counterEvidence": ["未触发规则不证明完全匿名或没有隐私风险"]
+  },
+  "unknown": {
+    "conditions": [],
+    "counterEvidence": ["缺失、过期或恢复时省略的证据不能补成已知结果"]
+  }
+}

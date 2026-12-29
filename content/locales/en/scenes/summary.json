@@ -1,0 +1,17 @@
+{
+  "title": "How many did I get right?",
+  "kicker": "OBSERVATION DOSSIER",
+  "lead": "Pencils down! Come mark my answers?",
+  "lines": [
+    "I logged {count} {count|observation|observations}. Readings still available: {available}.",
+    "When you finish, I’ll try to clear temporary progress. You can still scroll back while this page stays open."
+  ],
+  "reply": "Finish and clear temporary records",
+  "missing": {
+    "lead": "Oh dear. Not a single reading. I’m handing in a blank sheet.",
+    "lines": [
+      "I logged {count} {count|observation|observations}. Readings still available: {available}.",
+      "When you finish, I’ll try to clear temporary progress. You can still scroll back while this page stays open."
+    ]
+  }
+}

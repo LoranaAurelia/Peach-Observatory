@@ -1,0 +1,310 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Peach Observatory responsive QA</title>
+    <style>
+      body {
+        background: #24202c;
+        color: #ded6e8;
+        font: 14px/1.5 monospace;
+        margin: 20px;
+      }
+      nav {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 8px 18px;
+        max-width: 1000px;
+      }
+      a {
+        color: #eabada;
+      }
+      a[aria-current] {
+        color: #fff;
+        font-weight: bold;
+      }
+      h1 {
+        font-size: 22px;
+      }
+      p,
+      table,
+      details {
+        max-width: 1000px;
+      }
+      table {
+        border-collapse: collapse;
+        width: 100%;
+        table-layout: fixed;
+      }
+      th,
+      td {
+        border: 1px solid #887196;
+        padding: 6px 10px;
+        text-align: left;
+        overflow-wrap: anywhere;
+      }
+      th {
+        width: 150px;
+      }
+      pre {
+        white-space: pre-wrap;
+        overflow-wrap: anywhere;
+      }
+      [data-status='pass'] {
+        color: #b9e5cb;
+      }
+      [data-status='fail'] {
+        color: #ffb0ae;
+      }
+      iframe {
+        border: 1px solid #887196;
+        display: block;
+        margin: 20px 0;
+      }
+    </style>
+  </head>
+  <body>
+    <nav aria-label="Viewport presets">
+      <a href="?size=320">320 × 568</a>
+      <a href="?size=360">360 × 800</a>
+      <a href="?size=390">390 × 844</a>
+      <a href="?size=408">408 × 786</a>
+      <a href="?size=430">430 × 932</a>
+      <a href="?size=768">768 × 1024</a>
+      <a href="?size=1024">1024 × 768</a>
+      <a href="?size=1440">1440 × 900</a>
+      <a href="?size=1920">1920 × 1080</a>
+      <a href="?size=landscape">844 × 390</a>
+    </nav>
+    <h1 id="size"></h1>
+    <p>
+      Presets resize the current app without reloading its chapter or history. Measurements describe
+      the fixed-size iframe below; this harness may itself scroll horizontally at large presets.
+      Font families are computed CSS stacks, not proof of the selected glyph font.
+    </p>
+    <table aria-label="Live viewport measurements">
+      <tbody>
+        <tr>
+          <th>Fonts / viewport</th>
+          <td id="viewport-info">Waiting for frame…</td>
+        </tr>
+        <tr>
+          <th>Page overflow</th>
+          <td id="overflow">Waiting for frame…</td>
+        </tr>
+        <tr>
+          <th>Body font</th>
+          <td id="body-font">Waiting for frame…</td>
+        </tr>
+        <tr>
+          <th>Text samples</th>
+          <td><pre id="text-fonts">Waiting for frame…</pre></td>
+        </tr>
+        <tr>
+          <th>Logo extents</th>
+          <td id="logo">Waiting for frame…</td>
+        </tr>
+      </tbody>
+    </table>
+    <details id="offenders-details">
+      <summary>Elements extending outside the iframe viewport</summary>
+      <pre id="offenders">Waiting for frame…</pre>
+    </details>
+    <iframe id="viewport" title="Responsive preview" src="/"></iframe>
+    <script>
+      const sizes = {
+        320: [320, 568],
+        360: [360, 800],
+        390: [390, 844],
+        408: [408, 786],
+        430: [430, 932],
+        768: [768, 1024],
+        1024: [1024, 768],
+        1440: [1440, 900],
+        1920: [1920, 1080],
+        landscape: [844, 390],
+        tablet: [768, 1024],
+      };
+      const requested = new URLSearchParams(location.search).get('size');
+      let width, height;
+      let refresh = () => {};
+      const frame = document.querySelector('#viewport');
+      const nav = document.querySelector('nav');
+      const selectPreset = (preset, updateUrl = false) => {
+        [width, height] = sizes[preset];
+        frame.width = width;
+        frame.height = height;
+        document.querySelector('#size').textContent = `${width} × ${height}`;
+        for (const link of nav.querySelectorAll('a')) link.removeAttribute('aria-current');
+        nav
+          .querySelector(`a[href="?size=${preset === 'tablet' ? '768' : preset}"]`)
+          .setAttribute('aria-current', 'page');
+        if (updateUrl) {
+          const url = new URL(location.href);
+          url.searchParams.set('size', preset);
+          history.replaceState(null, '', url);
+        }
+        refresh();
+      };
+      selectPreset(Object.hasOwn(sizes, requested) ? requested : '390');
+      nav.addEventListener('click', (event) => {
+        if (event.button !== 0 || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey)
+          return;
+        const link = event.target.closest('a');
+        if (!link || !nav.contains(link)) return;
+        const preset = new URL(link.href).searchParams.get('size');
+        if (!Object.hasOwn(sizes, preset)) return;
+        event.preventDefault();
+        selectPreset(preset, true);
+      });
+      const show = (id, text, status) => {
+        const element = document.getElementById(id);
+        element.textContent = text;
+        if (status) element.dataset.status = status;
+        else delete element.dataset.status;
+      };
+      const px = (value) => `${Math.round(value * 100) / 100}px`;
+      let detach = () => {};
+      frame.addEventListener('load', () => {
+        detach();
+        const doc = frame.contentDocument;
+        const win = frame.contentWindow;
+        if (!doc?.body || !win) {
+          show('overflow', 'Frame is not same-origin or has no document.', 'fail');
+          return;
+        }
+        let queued = 0;
+        let disposed = false;
+        const visible = (element) => {
+          const style = win.getComputedStyle(element);
+          return (
+            element.getClientRects().length > 0 &&
+            style.visibility !== 'hidden' &&
+            style.display !== 'none' &&
+            !element.closest('.sr-only')
+          );
+        };
+        const font = (element) => {
+          const style = win.getComputedStyle(element);
+          return `${style.fontSize} / ${style.lineHeight}; ${style.fontFamily}`;
+        };
+        const label = (element) =>
+          element.tagName.toLowerCase() +
+          (element.id
+            ? `#${element.id}`
+            : [...element.classList]
+                .slice(0, 3)
+                .map((name) => `.${name}`)
+                .join(''));
+        const measure = () => {
+          queued = 0;
+          if (disposed) return;
+          const viewport = doc.documentElement.clientWidth;
+          const scroll = Math.max(doc.documentElement.scrollWidth, doc.body.scrollWidth);
+          const excess = Math.max(0, scroll - viewport);
+          const fontsReady = !doc.fonts || doc.fonts.status === 'loaded';
+          show(
+            'viewport-info',
+            `Fonts ${fontsReady ? 'loaded' : 'loading'}; requested ${width} × ${height}; inner ${win.innerWidth} × ${win.innerHeight}; client width ${viewport}px`,
+          );
+          show(
+            'overflow',
+            `${excess <= 1 ? 'PASS' : 'FAIL'}: scroll width ${scroll}px, viewport ${viewport}px, excess ${excess}px`,
+            excess <= 1 ? 'pass' : 'fail',
+          );
+          show('body-font', font(doc.body));
+          const selectors = [
+            '.welcome',
+            '.observer-voice p',
+            '.privacy-brief p',
+            '.session-prologue p',
+            '.dialogue-text',
+            '.permission-gate p',
+            '.modal-content p',
+            '.result-rows dd',
+          ];
+          const samples = selectors.flatMap((selector) => {
+            const element = [...doc.querySelectorAll(selector)].find(visible);
+            return element ? [`${selector}: ${font(element)}`] : [];
+          });
+          show('text-fonts', samples.join('\n') || 'No visible text sample in the current screen.');
+          const wrap = doc.querySelector('.logo-wrap');
+          const rendered = wrap?.querySelector('.logo-art, .logo-compact');
+          if (wrap && rendered && visible(rendered)) {
+            const bounds = wrap.getBoundingClientRect();
+            const vector = rendered.classList.contains('logo-art');
+            const range = doc.createRange();
+            range.selectNodeContents(rendered);
+            const ink = vector ? rendered.getBoundingClientRect() : range.getBoundingClientRect();
+            const spill = Math.max(0, bounds.left - ink.left, ink.right - bounds.right);
+            const mode = rendered.classList.contains('logo-compact')
+              ? 'compact'
+              : rendered.classList.contains('narrow')
+                ? 'split'
+                : 'full';
+            const ready = vector
+              ? !!rendered.querySelector('path[d]')
+              : fontsReady && rendered.textContent.trim().length > 0;
+            show(
+              'logo',
+              `${ready ? (spill <= 1 ? 'PASS' : 'FAIL') : 'WAIT'}: ${mode}; container ${px(bounds.width)}; ${vector ? 'vector bounds' : 'text range'} ${px(ink.width)} × ${px(ink.height)}; horizontal spill ${px(spill)}; ${vector ? 'font-independent geometry' : font(rendered)}`,
+              ready ? (spill <= 1 ? 'pass' : 'fail') : undefined,
+            );
+          } else {
+            show('logo', 'N/A: logo is not visible in the current screen.');
+          }
+          const offenders = [...doc.body.querySelectorAll('*')]
+            .filter(visible)
+            .map((element) => {
+              const rect = element.getBoundingClientRect();
+              const spill = Math.max(0, -rect.left, rect.right - viewport);
+              return { element, rect, spill };
+            })
+            .filter(({ spill }) => spill > 1)
+            .sort((a, b) => b.spill - a.spill)
+            .slice(0, 10);
+          show(
+            'offenders',
+            offenders
+              .map(
+                ({ element, rect, spill }) =>
+                  `${label(element)}: left ${px(rect.left)}, right ${px(rect.right)}, width ${px(rect.width)}, spill ${px(spill)}`,
+              )
+              .join('\n') ||
+              'None. Hidden logo measurement nodes and screen-reader-only text are excluded.',
+          );
+          document.querySelector('#offenders-details').open = excess > 1;
+        };
+        const schedule = () => {
+          if (!disposed && !queued) queued = requestAnimationFrame(measure);
+        };
+        refresh = schedule;
+        const mutations = new MutationObserver(schedule);
+        mutations.observe(doc.documentElement, {
+          childList: true,
+          subtree: true,
+          attributes: true,
+          characterData: true,
+        });
+        const resize = new ResizeObserver(schedule);
+        resize.observe(doc.documentElement);
+        resize.observe(doc.body);
+        win.addEventListener('resize', schedule);
+        doc.fonts?.addEventListener('loadingdone', schedule);
+        void Promise.resolve(doc.fonts?.ready).then(schedule);
+        schedule();
+        detach = () => {
+          disposed = true;
+          refresh = () => {};
+          cancelAnimationFrame(queued);
+          mutations.disconnect();
+          resize.disconnect();
+          win.removeEventListener('resize', schedule);
+          doc.fonts?.removeEventListener('loadingdone', schedule);
+        };
+      });
+      window.addEventListener('pagehide', () => detach());
+    </script>
+  </body>
+</html>

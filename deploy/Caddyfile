@@ -1,0 +1,5 @@
+# Suggested hostname only; configure DNS and replace it if needed. Access logging is intentionally not enabled.
+observatory.xuetao.host {
+	encode zstd gzip
+	reverse_proxy 127.0.0.1:3000
+}

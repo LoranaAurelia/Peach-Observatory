@@ -1,0 +1,39 @@
+# Same-origin CDN -> Caddy -> Peach Observatory. Read docs/CDN.md before enabling.
+# Caddy >= 2.8. Set AIRISU_CDN_RANGES in Caddy's own process environment to
+# the provider's current, exact origin-egress CIDRs, separated by spaces.
+# Do not use private_ranges, 0.0.0.0/0 or ::/0.
+{
+	servers {
+		trusted_proxies static {$AIRISU_CDN_RANGES}
+		trusted_proxies_strict
+		client_ip_headers X-Forwarded-For
+	}
+}
+
+# Replace with the public hostname; CDN origin SNI and Host must match it.
+observatory.xuetao.host {
+	encode zstd gzip
+
+	@outsideCdn not remote_ip {$AIRISU_CDN_RANGES}
+	handle @outsideCdn {
+		header Cache-Control "no-store"
+		header CDN-Cache-Control "no-store"
+		header Cloudflare-CDN-Cache-Control "no-store"
+		respond "Forbidden" 403
+	}
+
+	handle {
+		reverse_proxy 127.0.0.1:3000 {
+			# Normalize the validated chain at the outer trusted boundary.
+			# The application trusts only Caddy's actual connection address.
+			header_up X-Forwarded-For {client_ip}
+			header_up -Forwarded
+			header_up -X-Real-IP
+			header_up -CF-Connecting-IP
+			header_up -CF-Connecting-IPv6
+			header_up -True-Client-IP
+			# X-Airisu-Origin-Token is deliberately only forwarded.
+			# Set/overwrite it at the CDN, NEVER unconditionally inject here.
+		}
+	}
+}

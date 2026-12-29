@@ -1,0 +1,27 @@
+[
+  {
+    "id": "identity",
+    "number": "01",
+    "keys": ["ua", "platform", "uaHints", "worker", "capabilities"]
+  },
+  {
+    "id": "display",
+    "number": "02",
+    "keys": ["screen", "viewport", "input", "preferences"]
+  },
+  {
+    "id": "locale",
+    "number": "03",
+    "keys": ["languages", "timezone", "formats"]
+  },
+  {
+    "id": "hardware",
+    "number": "04",
+    "keys": ["cpu", "memory", "webgl", "webgpu", "media", "canvas", "audio", "fonts", "storage"]
+  },
+  {
+    "id": "privacy",
+    "number": "05",
+    "keys": ["privacy", "permissions", "connection"]
+  }
+]

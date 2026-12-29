@@ -1,0 +1,10 @@
+{
+  "title": "授权后多看到了什么",
+  "kicker": "PERMISSION REVIEW",
+  "lead": "咱把刚才试过的几项放到一起啦。",
+  "lines": [
+    "{permissionsSummary}",
+    "进度里会略过坐标、地名和设备原名，AI 摘要也一样。用 AI 解读时，摘要可能包含定位精度、距离和部分音视频设置。只有你选择查地名时，浏览器才会把坐标发给 BigDataCloud。"
+  ],
+  "reply": "好，来对答案。"
+}

@@ -1,0 +1,51 @@
+{
+  "name": "peach-observatory",
+  "version": "0.18.1",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=24.0.0"
+  },
+  "scripts": {
+    "dev": "node --import tsx apps/server/src/main.ts --dev",
+    "start": "node --import tsx apps/server/src/main.ts",
+    "build": "vite build",
+    "check": "svelte-check --tsconfig ./tsconfig.json && tsc --noEmit",
+    "test": "node --import tsx --test tests/*.test.ts",
+    "audit:copy": "node --import tsx scripts/audit-copy-matrix.ts",
+    "audit:copy:en": "node --import tsx --import ./scripts/english-preview.mjs scripts/audit-copy-matrix.ts",
+    "verify": "npm run check:boundaries && npm run check && npm test && npm run build",
+    "format": "prettier --write apps packages tests content config server-content docs README.md",
+    "check:boundaries": "node scripts/check-boundaries.mjs",
+    "release": "node scripts/release.mjs",
+    "test:offline": "node --experimental-transform-types --import ./scripts/native-test-loader.mjs --test tests/viewport.test.ts tests/database.test.ts tests/database-migration.test.ts",
+    "ai:check": "node --import tsx scripts/check-ai.ts",
+    "upgrade:0.16.5": "node scripts/upgrade-v0.16.5.mjs"
+  },
+  "dependencies": {
+    "@fastify/cookie": "^11.0.0",
+    "@fastify/middie": "^9.0.0",
+    "@fastify/static": "^10.1.9",
+    "altcha-lib": "^2.0.0",
+    "fastify": "^5.0.0",
+    "figlet": "^1.9.0",
+    "https-proxy-agent": "^9.1.0",
+    "ipaddr.js": "^2.2.0",
+    "maxmind": "^5.0.0",
+    "socks-proxy-agent": "^10.1.0",
+    "svelte": "^5.0.0",
+    "tsx": "^4.20.0",
+    "zod": "^4.0.0"
+  },
+  "devDependencies": {
+    "@sveltejs/vite-plugin-svelte": "^7.0.0",
+    "@types/figlet": "^1.7.0",
+    "@types/node": "^24.0.0",
+    "fake-indexeddb": "^6.0.0",
+    "prettier": "^3.6.2",
+    "prettier-plugin-svelte": "^3.4.0",
+    "svelte-check": "^4.0.0",
+    "typescript": "^5.9.0",
+    "vite": "^8.0.0"
+  }
+}

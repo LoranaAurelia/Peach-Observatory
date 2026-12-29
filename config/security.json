@@ -1,0 +1,17 @@
+{
+  "quotaWindowSeconds": 3600,
+  "reservationSeconds": 300,
+  "challengeSeconds": 300,
+  "admissionSeconds": 900,
+  "verificationCost": 16000,
+  "maxRequestsPerMinute": 40,
+  "cleanupSeconds": 60,
+  "httpRequestTimeoutMs": 30000,
+  "httpConnectionTimeoutMs": 10000,
+  "trustedProxies": [],
+  "allowedOrigins": [],
+  "originAuthRequired": false,
+  "deliveryProvider": null,
+  "ipv6Prefix": 64,
+  "requiredForAi": true
+}
