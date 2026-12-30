@@ -89,6 +89,22 @@ test('only stock branding is translated, including page metadata', () => {
   assert.equal(displayBranding(custom, 'zh-CN'), custom);
 });
 
+test('English introductions, speaker labels and consent use the same observer name', () => {
+  const name = 'Lorana Aurelia';
+  assert.equal(content.nav.observer, name);
+  assert.equal(content.boot.observer, name);
+  assert.equal(content.nav.observerRole, 'OBSERVER');
+  for (const line of [
+    content.boot.welcome,
+    content.nav.operatorTitle,
+    content.help.intro,
+    content.ai.description,
+    displayBranding(defaultBranding, 'en').description,
+  ]) {
+    assert.ok(line.includes(name), line);
+  }
+});
+
 test('catalogues agree on file names, keys, list positions and interpolation variables', () => {
   const dir = 'content/locales';
   const files = (lang: string) =>
@@ -165,7 +181,7 @@ test('all seven AI stages select language per request and share the same evidenc
     const { locale, ...legacy } = input;
     const zh = AiStageInput.parse(legacy);
     const prompt = assemblePrompt(input);
-    assert.match(prompt.text, /Snow Peach/);
+    assert.ok(prompt.text.includes(`You are ${content.nav.observer},`));
     assert.doesNotMatch(prompt.text, /\p{Script=Han}|\{\{/u);
     assert.match(assemblePrompt(zh).text, /雪桃/);
     assert.equal(assemblePrompt(input).hash, prompt.hash);

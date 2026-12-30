@@ -1,6 +1,6 @@
 {
   "title": "Let AI write this report?",
-  "description": "AI only writes the report. This site sends the summaries below to the model provider for Snow Peach’s commentary.",
+  "description": "AI only writes the report. This site sends the summaries below to the model provider for Lorana Aurelia’s commentary.",
   "retention": "This site holds AI jobs and results for up to {duration}. Continuing won’t extend that time. Expired records become inaccessible and are cleared while the service runs or when it restarts. Verification, quota and site spending records have separate retention periods. The model provider may keep data under its own policy.",
   "verification": "Your browser solves an ALTCHA challenge locally. No puzzles to look at or third-party verification service.",
   "quota": "One full run per {window} for each anonymous token or public IP. People sharing an IP may share this allowance.",

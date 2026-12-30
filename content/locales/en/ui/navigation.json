@@ -1,7 +1,7 @@
 {
   "welcome": "Welcome, anonymous visitor.",
-  "observer": "Snow Peach",
-  "observerRole": "LORANA AURELIA",
+  "observer": "Lorana Aurelia",
+  "observerRole": "OBSERVER",
   "entry": "Welcome",
   "network_gate": "Network check",
   "permissions": "Permissions",
@@ -81,7 +81,7 @@
   "simJitter": "Rune jitter",
   "simDescription": "INTERDIMENSIONAL LINK · DECORATIVE",
   "operatorLabel": "OBSERVER / 01",
-  "operatorTitle": "Snow Peach · {terminalCaption}",
+  "operatorTitle": "Lorana Aurelia · {terminalCaption}",
   "observing": "OBSERVING",
   "onDuty": "ON DUTY",
   "currentMode": "Mode",
